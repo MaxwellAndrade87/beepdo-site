@@ -450,10 +450,8 @@ function distribuirPlanilha(t, st, s, dia, livres, forcados, c, ativos, mesNovo)
   const av = linhas.filter((p) => livres.includes(p.id) || forcados.includes(p.id));
   const HD = av.length;
   const sup = (pid) => (mesNovo || !c.supMes[pid]) ? 0 : c.supMes[pid];
-  // Igual à planilha: no dia 1 não olha anteontem, e depois de mês com menos de 31 dias
-  // o dia 1 recomeça o rodízio (ninguém "vem de ontem").
-  const mesCurto = dd === 1 && diasNoMes(+s.slice(0, 4) - (s.slice(5, 7) === '01' ? 1 : 0), s.slice(5, 7) === '01' ? 12 : +s.slice(5, 7) - 1) < 31;
-  const ontem = (pid) => (mesCurto ? 0 : c.num[pid] || 0), anteontem = (pid) => (dd === 1 ? 0 : c.num2[pid] || 0), veioOntem = (pid) => !mesCurto && !!c.trabOntem[pid];
+  // Igual à planilha: no dia 1 do mês não olha anteontem.
+  const ontem = (pid) => c.num[pid] || 0, anteontem = (pid) => (dd === 1 ? 0 : c.num2[pid] || 0), veioOntem = (pid) => !!c.trabOntem[pid];
   const chave = (p) => { const idx = linhas.indexOf(p); return (3 - 2 * (ontem(p.id) > nP) - (anteontem(p.id) > nP)) * 10000 + (9 - sup(p.id)) * 100 + ((idx + dd) % 5); };
   const KV = {};
   av.forEach((p) => {
@@ -1323,6 +1321,7 @@ function cardSetor(st, si) {
     (st.sup.ativo !== false ? '<div class="row" style="gap:6px;flex-wrap:nowrap"><input class="i" type="color" data-c="supCor" data-s="' + si + '" value="' + st.sup.cor + '"><input class="i" style="width:84px" data-c="supPre" data-s="' + si + '" value="' + esc(st.sup.prefixo) + '" aria-label="Sigla do suporte"><input class="i" data-c="supNome" data-s="' + si + '" value="' + esc(st.sup.nome) + '"></div>' : '') +
     '<span class="sub" style="margin-top:6px">Código do dia de trabalho (usado quando não há posição)</span><div class="row" style="gap:6px;flex-wrap:nowrap"><input class="i" type="color" data-c="trCor" data-s="' + si + '" value="' + st.trab.cor + '"><input class="i" style="width:84px" data-c="trSig" data-s="' + si + '" value="' + esc(st.trab.sigla) + '"><input class="i" data-c="trNome" data-s="' + si + '" value="' + esc(st.trab.nome) + '"></div>' +
     '<label class="row" style="gap:8px;font-size:13px"><input type="checkbox" data-c="trOculto" data-s="' + si + '"' + (st.trab.oculto ? ' checked' : '') + '> Dias de trabalho em branco (só as folgas aparecem, com x)</label>' +
+    ((st.postos || []).length ? '<label class="row" style="gap:8px;font-size:13px"><input type="checkbox" data-c="distPlanilha" data-s="' + si + '"' + (st.distribuicao === 'planilha' ? ' checked' : '') + '> Rodízio do modelo de planilha com Índ. (SUP pra quem não foi SUP nos últimos 2 dias e foi menos vezes no mês; TF ocupa posto)</label>' : '') +
     '</div></div></div>';
 }
 A.stAdd = () => { const id = 's' + Date.now().toString(36); cfgSet((c) => { c.setores.push({ id, nome: 'Novo posto', ciclo: { nome: '6x1 / 5x2', blocos: [[6, 1], [5, 2]] }, postos: [], sup: { ativo: false, prefixo: 'SUP', nome: 'Suporte', cor: '#FBE3EA' }, trab: { sigla: 'ADM', nome: 'Trabalhando', cor: '#E3F4E8' } }); c.turnos.push({ id: 't' + Date.now().toString(36), setor: id, nome: 'ADM', ini: '08:00', fim: '17:59' }); }); render(); };
@@ -1354,6 +1353,7 @@ C.supNome = (el) => cfgSet(() => { stI(el).sup.nome = el.value; });
 C.trCor = (el) => { cfgSet(() => { stI(el).trab.cor = el.value; }); render(); };
 C.trSig = (el) => { const v = el.value.trim(); if (!v) return; const st = stI(el), old = st.trab.sigla; cfgSet(() => { st.trab.sigla = v; }); renomeiaCodigo(old, v); render(); };
 C.trOculto = (el) => { cfgSet(() => { stI(el).trab.oculto = el.checked; }); render(); };
+C.distPlanilha = (el) => { cfgSet(() => { const st = stI(el); if (el.checked) st.distribuicao = 'planilha'; else delete st.distribuicao; ['TF', 'CIL'].forEach((k) => { const x = S.cfg.siglas.find((y) => y.sigla === k); if (x) x.ocupaPosto = el.checked || undefined; }); }); render(); };
 C.trNome = (el) => cfgSet(() => { stI(el).trab.nome = el.value; });
 C.sCor = (el) => { cfgSet((c) => { c.siglas[+el.dataset.i].cor = el.value; }); render(); };
 C.sSig = (el) => { const v = el.value.trim(); if (!v) return; const old = S.cfg.siglas[+el.dataset.i].sigla; cfgSet((c) => { c.siglas[+el.dataset.i].sigla = v; }); renomeiaCodigo(old, v); render(); };
