@@ -1,0 +1,223 @@
+{
+  "_comentario": "Banco de pautas do blog do BeepDo. Cada ideia vem de um livro conhecido de rotina, trabalho ou resiliência. A matéria usa a IDEIA com texto próprio (nunca trechos do livro) e cita a obra. A automação (gerador/materia.js) combina cada ideia com um tipo de leitor e não repete combinação já usada (gerador/pautas-usadas.json). Para ter mais pautas, é só acrescentar livros ou contextos aqui.",
+  "contextos": [
+    "qualquer pessoa com a rotina corrida",
+    "quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+    "supervisores, coordenadores e gestores de equipe",
+    "mães e pais que trabalham fora",
+    "quem trabalha de casa (home office)",
+    "donos de pequenos comércios e autônomos",
+    "estudantes que trabalham e estudam ao mesmo tempo",
+    "quem está no primeiro emprego",
+    "operadores e técnicos de fábrica e indústria",
+    "profissionais de saúde e plantonistas",
+    "quem cuida da casa e da família",
+    "quem está passando por uma fase de muita cobrança no trabalho"
+  ],
+  "livros": [
+    { "titulo": "Hábitos Atômicos", "autor": "James Clear", "ideias": [
+      ["Melhorar 1% por dia: pequenas melhoras que somam muito com o tempo", "Rotina"],
+      ["Criar sistemas em vez de só definir metas", "Rotina"],
+      ["Hábito baseado em identidade: mudar quem você acredita ser, não só o resultado", "Resiliência"],
+      ["Deixar o bom hábito óbvio com sinais no ambiente", "Rotina"],
+      ["A regra dos dois minutos para começar um hábito", "Rotina"],
+      ["Empilhar hábitos: ligar um hábito novo a um que já existe", "Rotina"],
+      ["Nunca falhar duas vezes seguidas", "Resiliência"],
+      ["Registrar o progresso para tornar o hábito satisfatório", "Rotina"],
+      ["Aumentar o atrito para os maus hábitos e diminuir para os bons", "Rotina"]
+    ]},
+    { "titulo": "O Poder do Hábito", "autor": "Charles Duhigg", "ideias": [
+      ["O ciclo do hábito: deixa, rotina e recompensa", "Rotina"],
+      ["Hábitos angulares que puxam outras mudanças", "Rotina"],
+      ["Trocar a rotina mantendo a mesma deixa e a mesma recompensa", "Rotina"],
+      ["Força de vontade funciona como um músculo que cansa", "Resiliência"],
+      ["Planejar com antecedência como reagir aos momentos difíceis", "Resiliência"]
+    ]},
+    { "titulo": "Essencialismo", "autor": "Greg McKeown", "ideias": [
+      ["Menos, porém melhor: escolher o essencial", "Trabalho"],
+      ["Dizer não com elegância e respeito", "Trabalho"],
+      ["Toda escolha tem uma troca: aceitar os trade-offs", "Trabalho"],
+      ["Reservar espaço na agenda para pensar", "Trabalho"],
+      ["Cortar compromissos que não fazem mais sentido", "Trabalho"],
+      ["Deixar folga nos prazos para o imprevisto", "Trabalho"],
+      ["Criar rotinas que tornam o essencial automático", "Rotina"]
+    ]},
+    { "titulo": "A Única Coisa", "autor": "Gary Keller e Jay Papasan", "ideias": [
+      ["A pergunta do foco: qual é a única coisa que facilita todas as outras", "Trabalho"],
+      ["Bloquear um horário fixo para o que mais importa", "Trabalho"],
+      ["Efeito dominó: pequenas conquistas em sequência", "Resiliência"],
+      ["O mito de fazer várias coisas ao mesmo tempo", "Trabalho"],
+      ["Equilíbrio é contrapeso: dar mais atenção a uma área por um tempo", "Rotina"]
+    ]},
+    { "titulo": "Trabalho Focado", "autor": "Cal Newport", "ideias": [
+      ["Trabalho profundo e trabalho raso: separar os dois", "Trabalho"],
+      ["Rituais para entrar em concentração", "Trabalho"],
+      ["Planejar o dia em blocos de horário", "Trabalho"],
+      ["Treinar o foco aceitando um pouco de tédio", "Resiliência"],
+      ["Um ritual de fim de expediente para desligar do trabalho", "Rotina"]
+    ]},
+    { "titulo": "Minimalismo Digital", "autor": "Cal Newport", "ideias": [
+      ["Fazer uma faxina no uso do celular", "Rotina"],
+      ["Momentos sem tela para pensar com calma", "Resiliência"],
+      ["Escolher de propósito os aplicativos que valem a pena", "Rotina"]
+    ]},
+    { "titulo": "A Arte de Fazer Acontecer", "autor": "David Allen", "ideias": [
+      ["Tirar tudo da cabeça e colocar num lugar confiável", "Rotina"],
+      ["Definir a próxima ação concreta de cada pendência", "Trabalho"],
+      ["Se leva menos de dois minutos, faça agora", "Trabalho"],
+      ["A revisão semanal que mantém tudo sob controle", "Rotina"],
+      ["Organizar tarefas por contexto (onde e com o que se faz)", "Trabalho"],
+      ["Uma lista de algum dia, talvez para ideias sem pressa", "Rotina"]
+    ]},
+    { "titulo": "Engula Esse Sapo", "autor": "Brian Tracy", "ideias": [
+      ["Fazer primeiro a tarefa mais difícil do dia", "Trabalho"],
+      ["A regra 80/20 aplicada à lista de tarefas", "Trabalho"],
+      ["Planejar o dia seguinte na noite anterior", "Rotina"],
+      ["Pensar nas consequências para escolher prioridades", "Trabalho"]
+    ]},
+    { "titulo": "Garra", "autor": "Angela Duckworth", "ideias": [
+      ["Paixão e perseverança valem mais do que talento", "Resiliência"],
+      ["Prática deliberada: treinar o ponto fraco de propósito", "Trabalho"],
+      ["Encontrar propósito no próprio trabalho", "Resiliência"],
+      ["Esperança como habilidade de levantar depois da queda", "Resiliência"]
+    ]},
+    { "titulo": "Mindset", "autor": "Carol S. Dweck", "ideias": [
+      ["Mentalidade fixa e mentalidade de crescimento", "Resiliência"],
+      ["O poder do ainda não", "Resiliência"],
+      ["Elogiar o esforço e o processo, não só o resultado", "Trabalho"],
+      ["Tratar o erro como informação", "Resiliência"]
+    ]},
+    { "titulo": "Quatro Mil Semanas", "autor": "Oliver Burkeman", "ideias": [
+      ["Aceitar que nunca vai dar tempo de fazer tudo", "Resiliência"],
+      ["Escolher conscientemente o que deixar para trás", "Trabalho"],
+      ["Limitar quantas coisas ficam em andamento ao mesmo tempo", "Trabalho"],
+      ["A paciência como vantagem num mundo apressado", "Resiliência"],
+      ["Aproveitar o tempo livre sem transformá-lo em mais produtividade", "Rotina"]
+    ]},
+    { "titulo": "Opção B", "autor": "Sheryl Sandberg e Adam Grant", "ideias": [
+      ["As três armadilhas depois de um revés: achar que é pessoal, permanente e que atinge tudo", "Resiliência"],
+      ["Resiliência se constrói em grupo, não sozinho", "Resiliência"],
+      ["Reconhecer pequenas vitórias depois de um período difícil", "Resiliência"]
+    ]},
+    { "titulo": "Antifrágil", "autor": "Nassim Nicholas Taleb", "ideias": [
+      ["Sair mais forte do imprevisto, não só aguentar", "Resiliência"],
+      ["Ter reservas e folga para os dias ruins", "Resiliência"],
+      ["Pequenos erros cedo evitam grandes erros depois", "Trabalho"]
+    ]},
+    { "titulo": "Rápido e Devagar", "autor": "Daniel Kahneman", "ideias": [
+      ["Pensamento rápido e pensamento devagar na hora de decidir", "Trabalho"],
+      ["A falácia do planejamento: por que tudo demora mais que o previsto", "Trabalho"],
+      ["Decidir cansado: quando deixar a decisão para depois", "Resiliência"]
+    ]},
+    { "titulo": "Faça Tempo", "autor": "Jake Knapp e John Zeratsky", "ideias": [
+      ["Escolher um destaque para o dia", "Rotina"],
+      ["Montar barreiras contra as distrações", "Trabalho"],
+      ["Cuidar da energia: corpo, pausa e movimento", "Rotina"],
+      ["Refletir no fim do dia sobre o que funcionou", "Rotina"]
+    ]},
+    { "titulo": "O Princípio do Progresso", "autor": "Teresa Amabile e Steven Kramer", "ideias": [
+      ["Sentir progresso é o que mais motiva no trabalho", "Trabalho"],
+      ["Registrar pequenos avanços do dia", "Resiliência"],
+      ["O papel do líder em tirar obstáculos do caminho da equipe", "Trabalho"]
+    ]},
+    { "titulo": "Motivação 3.0", "autor": "Daniel H. Pink", "ideias": [
+      ["Autonomia: ter voz sobre como fazer o trabalho", "Trabalho"],
+      ["Maestria: a satisfação de ficar bom em algo", "Trabalho"],
+      ["Propósito: saber para que serve o que você faz", "Resiliência"]
+    ]},
+    { "titulo": "Quando: os segredos científicos do timing perfeito", "autor": "Daniel H. Pink", "ideias": [
+      ["Picos e vales de energia ao longo do dia", "Rotina"],
+      ["Pausas curtas que recuperam o rendimento", "Rotina"],
+      ["Recomeços: usar datas marcantes para começar de novo", "Resiliência"],
+      ["O meio do caminho: a queda de ânimo no meio do projeto", "Trabalho"]
+    ]},
+    { "titulo": "Os 7 Hábitos das Pessoas Altamente Eficazes", "autor": "Stephen R. Covey", "ideias": [
+      ["Ser proativo: focar no que está ao seu alcance", "Resiliência"],
+      ["Começar com o objetivo final em mente", "Trabalho"],
+      ["Primeiro o mais importante: urgente e importante não são a mesma coisa", "Trabalho"],
+      ["Procurar entender antes de ser entendido", "Trabalho"],
+      ["Afinar o instrumento: cuidar de si para render", "Rotina"],
+      ["Círculo de influência e círculo de preocupação", "Resiliência"]
+    ]},
+    { "titulo": "O Monge e o Executivo", "autor": "James C. Hunter", "ideias": [
+      ["Autoridade se conquista, poder se impõe", "Trabalho"],
+      ["Liderar servindo a equipe", "Trabalho"],
+      ["Ouvir de verdade como ferramenta de liderança", "Trabalho"]
+    ]},
+    { "titulo": "Indistraível", "autor": "Nir Eyal", "ideias": [
+      ["A distração começa dentro: os gatilhos internos", "Resiliência"],
+      ["Reservar tempo na agenda até para o lazer", "Rotina"],
+      ["Combinar regras com você mesmo para não se distrair", "Trabalho"]
+    ]},
+    { "titulo": "Comece pelo Porquê", "autor": "Simon Sinek", "ideias": [
+      ["Explicar o porquê antes do o quê ao pedir algo para a equipe", "Trabalho"],
+      ["Lembrar o porquê nos dias de desânimo", "Resiliência"]
+    ]},
+    { "titulo": "Líderes se Servem por Último", "autor": "Simon Sinek", "ideias": [
+      ["Segurança na equipe para errar e falar", "Trabalho"],
+      ["Confiança se constrói no dia a dia", "Trabalho"]
+    ]},
+    { "titulo": "Obrigado pelo Feedback", "autor": "Douglas Stone e Sheila Heen", "ideias": [
+      ["Como receber um feedback difícil sem se fechar", "Resiliência"],
+      ["Separar o recado de quem deu o recado", "Trabalho"]
+    ]},
+    { "titulo": "Conversas Difíceis", "autor": "Douglas Stone, Bruce Patton e Sheila Heen", "ideias": [
+      ["As três conversas dentro de uma conversa difícil", "Trabalho"],
+      ["Trocar a busca pelo culpado pela busca da solução", "Trabalho"]
+    ]},
+    { "titulo": "A Coragem de Ser Imperfeito", "autor": "Brené Brown", "ideias": [
+      ["Perfeccionismo trava mais do que ajuda", "Resiliência"],
+      ["Pedir ajuda também é força", "Resiliência"]
+    ]},
+    { "titulo": "O Jeito Harvard de Ser Feliz", "autor": "Shawn Achor", "ideias": [
+      ["Começar por um círculo pequeno de controle quando tudo parece demais", "Resiliência"],
+      ["A regra dos 20 segundos para facilitar o bom hábito", "Rotina"],
+      ["Treinar o olhar para o que deu certo no dia", "Resiliência"]
+    ]},
+    { "titulo": "Um Pequeno Passo Pode Mudar sua Vida", "autor": "Robert Maurer", "ideias": [
+      ["Passos tão pequenos que não dá para dizer não", "Rotina"],
+      ["Fazer perguntas pequenas para destravar a mudança", "Resiliência"]
+    ]},
+    { "titulo": "Ikigai", "autor": "Héctor García e Francesc Miralles", "ideias": [
+      ["Ter um motivo para levantar de manhã", "Resiliência"],
+      ["Movimento leve todos os dias", "Rotina"],
+      ["Comunidade e amizades como parte da rotina", "Rotina"]
+    ]},
+    { "titulo": "A Mágica da Arrumação", "autor": "Marie Kondo", "ideias": [
+      ["Ambiente arrumado ajuda a cabeça a se organizar", "Rotina"],
+      ["Arrumar por categoria, não por cômodo", "Rotina"]
+    ]},
+    { "titulo": "Scrum: a arte de fazer o dobro do trabalho na metade do tempo", "autor": "Jeff Sutherland", "ideias": [
+      ["Trabalhar em ciclos curtos com entregas pequenas", "Trabalho"],
+      ["Um quadro visual com a fazer, fazendo e feito", "Trabalho"],
+      ["Olhar para trás para melhorar: a retrospectiva", "Trabalho"]
+    ]},
+    { "titulo": "O Modelo Toyota", "autor": "Jeffrey K. Liker", "ideias": [
+      ["Melhoria contínua em passos pequenos (kaizen)", "Trabalho"],
+      ["Padronizar o que funciona para liberar a cabeça", "Trabalho"],
+      ["Ir ver no local onde o trabalho acontece", "Trabalho"],
+      ["Parar e resolver o problema na hora, sem esconder", "Trabalho"]
+    ]},
+    { "titulo": "Descanse", "autor": "Alex Soojung-Kim Pang", "ideias": [
+      ["Descanso faz parte do trabalho bem feito", "Rotina"],
+      ["Caminhadas e pausas que destravam ideias", "Rotina"],
+      ["Fins de semana e férias que descansam de verdade", "Resiliência"]
+    ]},
+    { "titulo": "Pense de Novo", "autor": "Adam Grant", "ideias": [
+      ["Saber rever uma opinião é sinal de força", "Resiliência"],
+      ["Testar ideias como um cientista no dia a dia", "Trabalho"]
+    ]},
+    { "titulo": "Dar e Receber", "autor": "Adam Grant", "ideias": [
+      ["Ajudar os outros sem se esgotar", "Resiliência"],
+      ["Colaborar sem deixar de proteger o próprio tempo", "Trabalho"]
+    ]},
+    { "titulo": "Ansiedade: como enfrentar o mal do século", "autor": "Augusto Cury", "ideias": [
+      ["Desacelerar o pensamento num dia agitado", "Resiliência"],
+      ["Gerenciar a mente antes de gerenciar a agenda", "Resiliência"]
+    ]},
+    { "titulo": "Foco", "autor": "Daniel Goleman", "ideias": [
+      ["Atenção é um recurso limitado que precisa de cuidado", "Trabalho"],
+      ["Prestar atenção nas pessoas ao redor no trabalho", "Trabalho"]
+    ]}
+  ]
+}
