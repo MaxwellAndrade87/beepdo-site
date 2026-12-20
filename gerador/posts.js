@@ -5,6 +5,247 @@
 // e corpo (HTML simples: <p>, <h2>, <ul>, <ol>, <blockquote>, <a>).
 module.exports = [
   {
+    slug: 'quando-o-dia-desanda-como-recomecar',
+    titulo: 'Quando o dia desanda: como recomeçar às 3 da tarde sem jogar a semana fora',
+    resumo: 'Imprevisto de manhã, plano todo atrasado e a vontade de desistir do dia. Veja como recomeçar no meio da tarde e salvar o que ainda dá.',
+    data: '2026-12-20',
+    hora: '14:10',
+    categoria: 'Resiliência',
+    leitura: 4,
+    capa: { emoji: '🔄', de: '#6D4AE0', para: '#3B6FE0' },
+    imagemPrompt: 'Uma mulher de uns 35 anos sentada à mesa da cozinha no meio da tarde, com uma caneca de café e um caderno aberto, respirando fundo e olhando para o caderno com expressão calma de quem decide recomeçar. Luz de tarde entrando pela janela, cozinha simples brasileira, um pouco de bagunça ao fundo.',
+    corpo: `
+<p>O dia começou com o ônibus atrasado. Depois veio uma reunião que não estava na agenda, um problema que ninguém previu e, quando você olhou o relógio, já eram três da tarde. A lista do dia está intacta. A tentação é clara: "hoje já era, amanhã eu começo direito".</p>
+<p>O problema é que "amanhã eu começo direito" empurra tudo para um dia que já tinha as próprias tarefas. Um dia perdido vira uma semana apertada.</p>
+
+<h2>Recomeçar não é recuperar tudo</h2>
+<p>O erro mais comum é tentar fazer em três horas o que estava planejado para oito. Não cabe, e a frustração de não caber faz a pessoa largar de vez. Recomeçar no meio da tarde é outra coisa: é escolher o que ainda vale a pena salvar.</p>
+
+<h2>O recomeço em 10 minutos</h2>
+<h3>1. Pare e respire (1 minuto)</h3>
+<p>Parece bobagem, mas decidir no meio da correria quase sempre dá errado. Um minuto parado já muda a qualidade da escolha.</p>
+<h3>2. Olhe a lista e marque só uma coisa (4 minutos)</h3>
+<p>Qual tarefa, se ficar pronta hoje, faz o resto da semana andar? Essa é a única obrigatória da tarde. O resto é bônus.</p>
+<h3>3. Mude a data do que não cabe (3 minutos)</h3>
+<p>Em vez de deixar as outras tarefas "atrasadas" encarando você, dê a cada uma uma data nova e realista. Tarefa com data não pesa igual tarefa atrasada.</p>
+<h3>4. Comece pela parte mais fácil da tarefa escolhida (2 minutos)</h3>
+<p>Abrir o arquivo, mandar a primeira mensagem, separar o material. O movimento puxa o resto.</p>
+
+<h2>O dia ruim não define a semana</h2>
+<p>Resiliência na rotina não é ter dias perfeitos. É conseguir voltar para o trilho sem precisar esperar a segunda-feira. Quem aprende a recomeçar às três da tarde perde menos dias inteiros.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>No <strong>Mural de Pendências</strong>, veja em um lugar só o que atrasou e mude a data de várias tarefas de uma vez.</li>
+  <li>Use o <strong>Meu dia</strong> para ver o que ainda cabe no horário que sobrou.</li>
+  <li>Coloque um alarme na tarefa escolhida para não deixar ela escapar no fim do dia.</li>
+</ul>
+<blockquote>O dia não precisa ser salvo inteiro. Basta salvar a parte que importa.</blockquote>
+`,
+  },
+  {
+    slug: 'cansaco-de-fim-de-ano-fechar-dezembro',
+    titulo: 'Cansaço de fim de ano: como fechar dezembro sem chegar se arrastando',
+    resumo: 'Entregas acumuladas, confraternizações, compras e o corpo pedindo férias. Um jeito simples de organizar dezembro e chegar inteiro em janeiro.',
+    data: '2026-12-20',
+    hora: '14:00',
+    categoria: 'Rotina',
+    leitura: 5,
+    capa: { emoji: '🎄', de: '#2E8B57', para: '#3B6FE0' },
+    imagemPrompt: 'Um homem de uns 40 anos no fim do dia de trabalho, sentado no sofá da sala ainda de roupa de trabalho, com a cabeça encostada e os olhos fechados por um instante, uma pequena árvore de Natal acesa ao fundo e sacolas de compras no chão. Luz quente de abajur, sala simples brasileira à noite.',
+    corpo: `
+<p>Dezembro tem um jeito próprio de apertar. O trabalho quer fechar tudo antes do recesso, a família quer marcar encontros, as compras de fim de ano se acumulam e, no meio disso, o cansaço do ano inteiro resolve aparecer de uma vez.</p>
+<p>Não dá para tirar tudo isso do mês. Mas dá para parar de carregar tudo na cabeça ao mesmo tempo.</p>
+
+<h2>1. Separe o que fecha agora do que pode virar janeiro</h2>
+<p>Nem tudo precisa estar pronto até o dia 31. Faça uma lista do que está pendente e divida em duas: o que realmente precisa fechar em dezembro e o que pode começar o ano. A segunda lista costuma ser maior do que parece, e isso alivia muito.</p>
+
+<h2>2. Coloque os compromissos sociais na agenda, não só na memória</h2>
+<p>Amigo secreto, confraternização da empresa, ceia na casa de alguém, presente que precisa ser comprado. Quando isso fica só na cabeça, vira aquela sensação de que você está esquecendo alguma coisa o tempo todo.</p>
+
+<h2>3. Proteja pelo menos um momento sem compromisso por semana</h2>
+<p>Parece contraditório no mês mais cheio do ano, mas é justamente por isso. Uma noite livre por semana segura mais o ritmo do que tentar dar conta de tudo sem pausa.</p>
+
+<h2>4. Não deixe as rotinas básicas caírem</h2>
+<p>Beber água, tomar o remédio na hora certa, dormir um pouco melhor. São as primeiras coisas que somem quando a agenda aperta, e são as que mais fazem falta quando somem.</p>
+
+<h2>5. Faça uma lista de "começar em janeiro"</h2>
+<p>Ideias, projetos e mudanças que você quer fazer no ano novo merecem um lugar só delas. Assim elas param de disputar espaço com as entregas de dezembro.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Crie um projeto <strong>"Fechar 2026"</strong> com o que precisa ficar pronto este mês e outro <strong>"Começar em janeiro"</strong> para o resto.</li>
+  <li>Coloque alarme nas confraternizações e nas compras com data certa.</li>
+  <li>Use as <strong>Rotinas</strong> para lembrar de água e remédio mesmo nos dias mais corridos.</li>
+</ul>
+<blockquote>Dezembro não precisa ser leve. Só precisa caber.</blockquote>
+`,
+  },
+  {
+    slug: 'resiliencia-no-trabalho-nao-e-aguentar-tudo',
+    titulo: 'Resiliência no trabalho não é aguentar tudo calado',
+    resumo: 'Ser resiliente não é engolir sobrecarga até explodir. É saber se recuperar, ajustar o ritmo e pedir ajuda na hora certa. Entenda a diferença.',
+    data: '2026-12-20',
+    hora: '13:50',
+    categoria: 'Resiliência',
+    leitura: 5,
+    capa: { emoji: '🌱', de: '#2E8B57', para: '#6D4AE0' },
+    imagemPrompt: 'Uma supervisora de uns 40 anos numa sala de reunião simples de uma empresa brasileira, sentada com postura tranquila, olhando a pauta impressa com atenção enquanto dois colegas conversam ao fundo, desfocados. Expressão serena e firme. Luz natural de janela, ambiente de trabalho real.',
+    corpo: `
+<p>"Fulano é resiliente, aguenta qualquer pressão." Parece elogio, mas muitas vezes descreve alguém que está segurando mais do que devia, sem falar nada, até o dia em que não segura mais.</p>
+<p>Resiliência de verdade é outra coisa. Não é a capacidade de aguentar tudo. É a capacidade de voltar ao normal depois de um período difícil, e de perceber a tempo quando o difícil está virando permanente.</p>
+
+<h2>O que resiliência não é</h2>
+<ul>
+  <li><strong>Não é dizer sim para tudo.</strong> Quem aceita qualquer demanda não está sendo forte, está adiando um problema.</li>
+  <li><strong>Não é esconder o cansaço.</strong> Fingir que está tudo bem impede que alguém ajude enquanto ainda dá tempo.</li>
+  <li><strong>Não é nunca errar.</strong> Errar e corrigir rápido é muito mais resiliente do que travar com medo de errar.</li>
+</ul>
+
+<h2>O que resiliência é</h2>
+<h3>Saber o próprio limite</h3>
+<p>Perceber quando a semana está pesada demais e reorganizar antes de chegar no esgotamento. Isso inclui renegociar prazos com antecedência, e não no dia da entrega.</p>
+<h3>Ter rotinas que seguram o básico</h3>
+<p>Nos períodos difíceis, quem tem uma rotina mínima (dormir, comer, pausas, lista do dia) se recupera mais rápido. A rotina funciona como um chão firme quando o resto balança.</p>
+<h3>Separar o urgente do importante</h3>
+<p>Sob pressão, tudo parece urgente. Resiliência também é parar um minuto para separar o que precisa ser feito agora do que só está fazendo barulho.</p>
+<h3>Pedir ajuda sem culpa</h3>
+<p>Dividir uma demanda com o colega ou avisar o gestor de que não vai dar conta não é fraqueza. É o que evita que um problema pequeno vire um problema grande.</p>
+
+<h2>Para quem lidera</h2>
+<p>Se você coordena uma equipe, vale olhar com cuidado para quem "aguenta tudo". Muitas vezes é a pessoa mais perto do limite. Conversar antes evita perder alguém bom por cansaço.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Use a <strong>Matriz de prioridades</strong> para separar o urgente do importante quando tudo parece pegar fogo.</li>
+  <li>Monte uma rotina mínima de pausas e água nas <strong>Rotinas</strong>.</li>
+  <li>Quando precisar renegociar um prazo, mude a data da tarefa na hora e coloque um lembrete para avisar quem precisa saber.</li>
+</ul>
+<blockquote>Ser resiliente é dobrar sem quebrar, e não carregar o peso sozinho até quebrar.</blockquote>
+`,
+  },
+  {
+    slug: 'volta-das-ferias-primeira-semana',
+    titulo: 'Volta das férias: como não se afogar na primeira semana',
+    resumo: 'E-mails acumulados, pendências esquecidas e a cabeça ainda no descanso. Um roteiro simples para voltar ao trabalho sem perder o que as férias trouxeram.',
+    data: '2026-12-20',
+    hora: '13:40',
+    categoria: 'Trabalho',
+    leitura: 4,
+    capa: { emoji: '🧳', de: '#2E86E0', para: '#6D4AE0' },
+    imagemPrompt: 'Um homem de uns 35 anos chegando de manhã cedo a um escritório simples, pendurando a mochila na cadeira e olhando a mesa com um leve sorriso tranquilo, com uma caneca de café na mão. Luz da manhã entrando pela janela, poucas pessoas ao fundo, ambiente de trabalho brasileiro real.',
+    corpo: `
+<p>As férias acabaram, e a volta costuma ser em alta velocidade: centenas de mensagens, pendências que ficaram pela metade e todo mundo querendo falar com você no primeiro dia. Em dois dias, parece que o descanso nem aconteceu.</p>
+<p>Dá para voltar de outro jeito. O segredo é não tentar resolver tudo no primeiro dia.</p>
+
+<h2>Antes de sair (se ainda der tempo)</h2>
+<p>Se você ainda vai tirar férias, reserve meia hora no último dia para anotar onde parou cada coisa e o que precisa ser feito na volta. É um presente para você mesmo daqui a algumas semanas.</p>
+
+<h2>O primeiro dia: só reconhecimento</h2>
+<p>Não marque entregas para o primeiro dia. Use a manhã para entender o que mudou: leia os resumos, converse com quem ficou, veja o que está pegando fogo de verdade. Responder tudo de uma vez só aumenta a sensação de afogamento.</p>
+
+<h2>Faça a triagem das mensagens</h2>
+<ul>
+  <li><strong>Já resolvido:</strong> muita coisa se resolveu sem você. Arquive sem culpa.</li>
+  <li><strong>Precisa de ação:</strong> vire tarefa com data, em vez de deixar na caixa de entrada.</li>
+  <li><strong>Só para saber:</strong> leia rápido e siga em frente.</li>
+</ul>
+
+<h2>Monte a semana com folga</h2>
+<p>Distribua as pendências ao longo da semana, deixando espaço para o que ainda vai aparecer. A primeira semana sempre traz surpresas, e é melhor ter espaço para elas do que estourar a agenda na quarta-feira.</p>
+
+<h2>Guarde uma coisa das férias</h2>
+<p>Pode ser dormir um pouco mais cedo, caminhar no fim do dia ou almoçar longe da mesa. Levar um hábito do descanso para a rotina ajuda a não perder tudo o que as férias trouxeram.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Antes de sair, crie um projeto <strong>"Volta das férias"</strong> com tudo o que ficou pendente.</li>
+  <li>Na volta, transforme as mensagens que pedem ação em tarefas com data, sem deixar nada só na memória.</li>
+  <li>Use o <strong>Meu dia</strong> para ver quanto ainda cabe em cada dia da semana.</li>
+</ul>
+<blockquote>A volta das férias não precisa ser uma corrida. Pode ser uma retomada.</blockquote>
+`,
+  },
+  {
+    slug: 'quando-tudo-parece-urgente',
+    titulo: 'Quando tudo parece urgente: como decidir o que fazer primeiro',
+    resumo: 'Cinco pessoas pedindo coisas "para ontem" e uma lista que não para de crescer. Um método simples para escolher a ordem sem travar.',
+    data: '2026-12-20',
+    hora: '13:30',
+    categoria: 'Trabalho',
+    leitura: 5,
+    capa: { emoji: '🚦', de: '#E0662E', para: '#3B6FE0' },
+    imagemPrompt: 'Um supervisor de uns 45 anos numa fábrica de bebidas brasileira, usando uniforme e óculos de proteção, em pé ao lado de uma bancada, anotando prioridades numa prancheta com expressão concentrada enquanto um colega se aproxima ao fundo. Ambiente industrial real com tubulações e tanques desfocados, luz natural.',
+    corpo: `
+<p>O telefone toca, chega mensagem no grupo, alguém passa na sua mesa e o e-mail tem três pedidos marcados como "urgente". Tudo é para agora. Quando tudo é urgente, a tendência é fazer o que grita mais alto, e não o que importa mais.</p>
+
+<h2>Urgente não é o mesmo que importante</h2>
+<p><strong>Urgente</strong> é o que tem prazo curto ou alguém cobrando. <strong>Importante</strong> é o que tem impacto de verdade no resultado, na segurança, na equipe ou no cliente. Uma coisa pode ser as duas, só uma ou nenhuma.</p>
+
+<h2>O método das quatro caixas</h2>
+<ol>
+  <li><strong>Urgente e importante:</strong> faça agora. Problema que para a produção, cliente esperando, risco de segurança.</li>
+  <li><strong>Importante, mas não urgente:</strong> agende. Planejamento, treinamento, melhoria de processo. É aqui que se evita o urgente de amanhã.</li>
+  <li><strong>Urgente, mas não importante:</strong> delegue ou resolva rápido. Muita coisa que chega com pressa pode ser feita por outra pessoa.</li>
+  <li><strong>Nem urgente, nem importante:</strong> corte ou deixe para depois, sem culpa.</li>
+</ol>
+
+<h2>Na prática, em 5 minutos</h2>
+<p>Quando a pressão subir, pare e escreva tudo o que está pendente. Coloque cada item em uma das quatro caixas. Comece pela primeira e só passe para a próxima quando ela estiver vazia ou encaminhada.</p>
+
+<h2>Responda quem está esperando</h2>
+<p>Parte da ansiedade de quem pede vem de não saber quando vai ser atendido. Um retorno simples, como "vejo isso às 15h", tira a pressão da conversa e te dá tempo para fazer na ordem certa.</p>
+
+<h2>Proteja a caixa 2</h2>
+<p>O segredo de quem tem menos urgência é cuidar bem do importante que ainda não é urgente. Reserve um horário fixo na semana para isso, como se fosse uma reunião.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Use a <strong>Matriz de prioridades</strong> para arrastar as tarefas para as quatro caixas.</li>
+  <li>Defina prioridade alta só no que é realmente da caixa 1.</li>
+  <li>Crie uma tarefa recorrente semanal para o trabalho importante que não pode ficar sempre para depois.</li>
+</ul>
+<blockquote>Quem só apaga incêndio nunca tem tempo de tirar o que pega fogo do caminho.</blockquote>
+`,
+  },
+  {
+    slug: 'pequenas-rotinas-que-seguram-o-dia',
+    titulo: 'Pequenas rotinas que seguram o dia: água, remédio e pausas',
+    resumo: 'Os hábitos mais simples são os primeiros a sumir quando a agenda aperta. Veja como manter o básico funcionando sem depender da memória.',
+    data: '2026-12-20',
+    hora: '13:20',
+    categoria: 'Rotina',
+    leitura: 4,
+    capa: { emoji: '💧', de: '#2E86E0', para: '#2E8B57' },
+    imagemPrompt: 'Uma senhora de uns 60 anos em casa de manhã, em pé na cozinha, segurando um copo de água e uma pequena caixa organizadora de comprimidos, com expressão tranquila. Luz da manhã entrando pela janela, cozinha brasileira simples e arrumada, uma planta no parapeito.',
+    corpo: `
+<p>Ninguém esquece de propósito de beber água ou de tomar o remédio. Acontece porque o dia enche, a cabeça vai para outras coisas e o básico fica para depois. No fim do dia, a garrafa está cheia e o comprimido continua na caixinha.</p>
+<p>Essas pequenas rotinas parecem detalhe, mas são elas que seguram o resto. Com sono ruim, sem água e sem pausa, qualquer tarefa fica mais pesada.</p>
+
+<h2>Por que o básico some primeiro</h2>
+<p>Tarefas grandes têm prazo, cobrança e alguém esperando. Beber água não tem ninguém cobrando. Por isso, quando a agenda aperta, é a primeira coisa que perde espaço. A solução não é força de vontade, é tirar isso da memória.</p>
+
+<h2>Três rotinas que fazem diferença</h2>
+<h3>Água</h3>
+<p>Em vez de uma meta vaga, divida o dia em momentos: ao acordar, no meio da manhã, no almoço, no meio da tarde e à noite. Um lembrete em cada um resolve mais do que uma garrafa enorme esquecida na mesa.</p>
+<h3>Remédio</h3>
+<p>Remédio com horário não pode depender de "quando eu lembrar". Lembrete na hora certa, com opção de adiar alguns minutos se estiver ocupado, evita tanto o esquecimento quanto a dose dobrada por dúvida.</p>
+<h3>Pausas</h3>
+<p>Uma pausa de cinco minutos a cada uma ou duas horas para levantar, esticar o corpo e olhar para longe da tela. Parece perda de tempo, mas a cabeça volta mais descansada.</p>
+
+<h2>Comece pequeno</h2>
+<p>Não tente criar cinco hábitos de uma vez. Escolha um, deixe ele funcionar por duas semanas e só então acrescente outro. Rotina que dura é rotina que cabe no seu dia real.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Nas <strong>Rotinas</strong>, crie a de água com os horários que fazem sentido para você e registre cada copo com um toque.</li>
+  <li>A rotina de <strong>remédio</strong> lembra na hora certa e permite adiar alguns minutos sem perder o controle.</li>
+  <li>Para pausas no trabalho, use uma tarefa recorrente com lembrete durante o expediente.</li>
+</ul>
+<blockquote>O básico bem feito todos os dias vale mais do que a grande mudança que dura uma semana.</blockquote>
+`,
+  },
+  {
     slug: 'organizar-a-semana-no-domingo',
     titulo: 'Domingo à noite: 15 minutos para organizar a semana inteira',
     resumo: 'Uma revisão rápida no domingo evita a sensação de começar a segunda correndo atrás. Veja o roteiro de 15 minutos para planejar a semana.',
