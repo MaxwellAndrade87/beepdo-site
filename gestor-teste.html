@@ -451,15 +451,19 @@ function distribuirPlanilha(t, st, s, dia, livres, forcados, c, ativos, mesNovo)
   const av = linhas.filter((p) => livres.includes(p.id) || forcados.includes(p.id));
   const HD = av.length;
   const sup = (pid) => (mesNovo || !c.supMes[pid]) ? 0 : c.supMes[pid];
-  const chave = (p) => { const idx = linhas.indexOf(p); return (3 - 2 * ((c.num[p.id] || 0) > nP) - ((c.num2[p.id] || 0) > nP)) * 10000 + (9 - sup(p.id)) * 100 + ((idx + dd) % 5); };
+  // Igual à planilha: no dia 1 não olha anteontem, e depois de mês com menos de 31 dias
+  // o dia 1 recomeça o rodízio (ninguém "vem de ontem").
+  const mesCurto = dd === 1 && diasNoMes(+s.slice(0, 4) - (s.slice(5, 7) === '01' ? 1 : 0), s.slice(5, 7) === '01' ? 12 : +s.slice(5, 7) - 1) < 31;
+  const ontem = (pid) => (mesCurto ? 0 : c.num[pid] || 0), anteontem = (pid) => (dd === 1 ? 0 : c.num2[pid] || 0), veioOntem = (pid) => !mesCurto && !!c.trabOntem[pid];
+  const chave = (p) => { const idx = linhas.indexOf(p); return (3 - 2 * (ontem(p.id) > nP) - (anteontem(p.id) > nP)) * 10000 + (9 - sup(p.id)) * 100 + ((idx + dd) % 5); };
   const KV = {};
   av.forEach((p) => {
     if (forcados.includes(p.id)) { KV[p.id] = numPosto(dia.posto[p.id], P, st); return; }
     const k = chave(p), i = linhas.indexOf(p);
     const jp = av.filter((q) => { const kq = chave(q); return kq < k || (kq === k && linhas.indexOf(q) < i); }).length;
-    const TL = c.num[p.id] || 0;
+    const TL = ontem(p.id);
     if (jp >= nP) KV[p.id] = jp + 1;
-    else if (!c.trabOntem[p.id]) KV[p.id] = 0;
+    else if (!veioOntem(p.id)) KV[p.id] = 0;
     else if (TL > nP || TL <= 0) KV[p.id] = 0;
     else if (HD >= nP) KV[p.id] = (TL % nP) + 1;
     else KV[p.id] = TL === 1 ? 2 : TL === 2 ? 1 : 0;
@@ -865,7 +869,12 @@ function ieLer(wb) {
       const fim = ie >= 0 ? ie : L.length;
       for (const l of L.slice(top + 1, fim)) {
         const nome = String(l[2] || '').trim(); if (!nome || /^(A|B|C|ADM)$/.test(ieNorm(l[0])) === false) continue;
-        for (let j = 1; j <= nd; j++) { const s = dataDe(j); if (s >= inicio) break; const v = ieCodigo(l[3 + j]); if (v && v.cod && v.cod !== 'F') oficiais.push({ apelido: nome, s, cod: v.cod }); }
+        for (let j = 1; j <= nd; j++) {
+          const s = dataDe(j); if (s >= inicio) break;
+          const v = ieCodigo(l[3 + j]);
+          if (v && v.cod && v.cod !== 'F') oficiais.push({ apelido: nome, s, cod: v.cod });
+          else if (!v && ieNorm(l[0]) !== 'ADM') oficiais.push({ apelido: nome, s, cod: 'x' }); // em branco: fora desta escala
+        }
       }
     }
   });
