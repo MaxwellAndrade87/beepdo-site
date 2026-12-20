@@ -125,45 +125,45 @@ module.exports = [
 `,
   },
   {
-    slug: 'alarme-ou-notificacao-qual-lembrete-funciona',
-    titulo: 'Alarme ou notificação: qual lembrete funciona de verdade',
-    resumo: 'A notificação chega, você vê e esquece. O alarme toca até você agir. Entenda quando usar cada um para não perder compromisso importante.',
+    slug: 'volta-das-ferias-primeira-semana',
+    titulo: 'Volta das férias: como não se afogar na primeira semana',
+    resumo: 'E-mails acumulados, pendências esquecidas e a cabeça ainda no descanso. Um roteiro simples para voltar ao trabalho sem perder o que as férias trouxeram.',
     data: '2026-12-20',
     hora: '13:40',
-    categoria: 'Dicas do app',
+    categoria: 'Trabalho',
     leitura: 4,
-    capa: { emoji: '⏰', de: '#E0662E', para: '#6D4AE0' },
-    imagemPrompt: 'Um homem de uns 30 anos no balcão de uma loja pequena, pegando o celular que está tocando um alarme sobre o balcão, com expressão de quem lembrou de algo importante na hora certa. A tela do celular está desfocada e sem texto legível. Luz natural, comércio de bairro brasileiro.',
+    capa: { emoji: '🧳', de: '#2E86E0', para: '#6D4AE0' },
+    imagemPrompt: 'Um homem de uns 35 anos chegando de manhã cedo a um escritório simples, pendurando a mochila na cadeira e olhando a mesa com um leve sorriso tranquilo, com uma caneca de café na mão. Luz da manhã entrando pela janela, poucas pessoas ao fundo, ambiente de trabalho brasileiro real.',
     corpo: `
-<p>Quase todo mundo já passou por isso: a notificação chegou na hora certa, você viu, pensou "já faço" e, meia hora depois, tinha esquecido completamente. Não foi falta de aviso. Foi o tipo errado de aviso.</p>
+<p>As férias acabaram, e a volta costuma ser em alta velocidade: centenas de mensagens, pendências que ficaram pela metade e todo mundo querendo falar com você no primeiro dia. Em dois dias, parece que o descanso nem aconteceu.</p>
+<p>Dá para voltar de outro jeito. O segredo é não tentar resolver tudo no primeiro dia.</p>
 
-<h2>A notificação é um recado</h2>
-<p>Ela aparece, faz um som curto e fica esperando na barra do celular, junto com dezenas de outras. É ótima para coisas que podem esperar alguns minutos ou horas: responder uma mensagem, comprar pão na volta, olhar um e-mail.</p>
-<p>O problema é que um recado é fácil de ignorar. Se você está dirigindo, numa reunião ou no meio de outra tarefa, ele passa.</p>
+<h2>Antes de sair (se ainda der tempo)</h2>
+<p>Se você ainda vai tirar férias, reserve meia hora no último dia para anotar onde parou cada coisa e o que precisa ser feito na volta. É um presente para você mesmo daqui a algumas semanas.</p>
 
-<h2>O alarme é um chamado</h2>
-<p>O alarme toca em tela cheia e continua tocando até você fazer alguma coisa: concluir, adiar ou parar. Ele não deixa o lembrete passar despercebido. É o tipo certo para o que não pode falhar:</p>
+<h2>O primeiro dia: só reconhecimento</h2>
+<p>Não marque entregas para o primeiro dia. Use a manhã para entender o que mudou: leia os resumos, converse com quem ficou, veja o que está pegando fogo de verdade. Responder tudo de uma vez só aumenta a sensação de afogamento.</p>
+
+<h2>Faça a triagem das mensagens</h2>
 <ul>
-  <li>Remédio com horário certo.</li>
-  <li>Buscar alguém em um horário marcado.</li>
-  <li>Reunião ou entrega com hora exata.</li>
-  <li>Conta que vence hoje.</li>
-  <li>Qualquer coisa que, se esquecer, dá prejuízo.</li>
+  <li><strong>Já resolvido:</strong> muita coisa se resolveu sem você. Arquive sem culpa.</li>
+  <li><strong>Precisa de ação:</strong> vire tarefa com data, em vez de deixar na caixa de entrada.</li>
+  <li><strong>Só para saber:</strong> leia rápido e siga em frente.</li>
 </ul>
 
-<h2>A regra simples</h2>
-<p>Pergunte: "se eu esquecer isso, o que acontece?". Se a resposta for "nada grave", notificação basta. Se for "vou ter problema", use alarme.</p>
+<h2>Monte a semana com folga</h2>
+<p>Distribua as pendências ao longo da semana, deixando espaço para o que ainda vai aparecer. A primeira semana sempre traz surpresas, e é melhor ter espaço para elas do que estourar a agenda na quarta-feira.</p>
 
-<h2>Adiar com consciência</h2>
-<p>Às vezes o alarme toca na hora errada. Em vez de parar e confiar na memória, adie por um tempo definido, como 10 ou 30 minutos. O lembrete volta, e você não depende de lembrar sozinho.</p>
+<h2>Guarde uma coisa das férias</h2>
+<p>Pode ser dormir um pouco mais cedo, caminhar no fim do dia ou almoçar longe da mesa. Levar um hábito do descanso para a rotina ajuda a não perder tudo o que as férias trouxeram.</p>
 
 <h2>No BeepDo</h2>
 <ul>
-  <li>Ative o <strong>modo alarme</strong> nas tarefas importantes: ele toca em tela cheia, mesmo com o celular bloqueado.</li>
-  <li>Na tela do alarme, dá pra adiar por alguns minutos com um toque, e ele volta na hora certa.</li>
-  <li>Deixe as tarefas do dia a dia com lembrete comum, para não transformar tudo em alarme.</li>
+  <li>Antes de sair, crie um projeto <strong>"Volta das férias"</strong> com tudo o que ficou pendente.</li>
+  <li>Na volta, transforme as mensagens que pedem ação em tarefas com data, sem deixar nada só na memória.</li>
+  <li>Use o <strong>Meu dia</strong> para ver quanto ainda cabe em cada dia da semana.</li>
 </ul>
-<blockquote>Lembrete que pode ser ignorado serve para o que pode esperar. O resto merece alarme.</blockquote>
+<blockquote>A volta das férias não precisa ser uma corrida. Pode ser uma retomada.</blockquote>
 `,
   },
   {
