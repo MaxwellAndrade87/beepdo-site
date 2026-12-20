@@ -86,7 +86,7 @@ a:hover .foto{transform:scale(1.04)}
 .sec-topo h2 a{color:var(--t);text-decoration:none}
 .sec-topo h2 a:hover{color:var(--ac)}
 .setas{display:flex;gap:8px}
-.setas button{width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:var(--card);color:var(--t);font-size:20px;line-height:1;cursor:pointer}
+.setas button{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--bd);background:var(--card);color:var(--t);font-size:20px;line-height:1;cursor:pointer}
 .setas button:hover{border-color:var(--ac);color:var(--ac)}
 
 /* dicas rápidas */
