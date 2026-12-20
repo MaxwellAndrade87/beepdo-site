@@ -491,7 +491,7 @@ function escalaMes(a, m) {
   const ativos = S.equipe.filter((p) => p.ativo !== false);
   const alertas = [];
   const turnos = S.cfg.turnos.map((t) => {
-    const pess = ativos.filter((p) => dias.some((s) => naLinha(p, s, t.id))).sort((x, y) => ((turnoEm(x, dias[dias.length - 1]) === t.id ? 0 : 1) - (turnoEm(y, dias[dias.length - 1]) === t.id ? 0 : 1)) || x.nome.localeCompare(y.nome));
+    const pess = ativos.filter((p) => dias.some((s) => naLinha(p, s, t.id))).sort((x, y) => ((turnoEm(x, dias[dias.length - 1]) === t.id ? 0 : 1) - (turnoEm(y, dias[dias.length - 1]) === t.id ? 0 : 1)) || ((x.ordem == null ? 999 : x.ordem) - (y.ordem == null ? 999 : y.ordem)) || x.nome.localeCompare(y.nome));
     const linhas = pess.map((p) => {
       let trab = 0, folgas = 0, fer = 0;
       const cods = dias.map((s) => { const c = celula(p, s, t.id); if (localDe(p, s) !== t.id) return c; if (trabalhando(c)) { trab++; if (feriado(s) && S.cfg.feriadoModo === 'bh') fer += S.cfg.jornada; } else if (c === 'x') folgas++; return c; });
