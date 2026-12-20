@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Área do Gestor (teste) - BeepDo</title>
@@ -351,7 +352,7 @@ function remanejoLinha(a) { return !a.ate || diffD(a.de, a.ate) + 1 >= (S.cfg.re
 function siglaDoTurno(t) { const x = S.cfg.siglas.find((y) => y.tipo === 'turno' && y.destino === t); return x ? x.sigla : 'x'; }
 function localDe(p, s) { return diaEscala(s).turno[p.id] || turnoEm(p, s); }
 function naLinha(p, s, T) { if (turnoEm(p, s) === T) { const r = ausenciaDe(p.id, s); if (!(r && !r.ate && (siglaInfo(r.sigla) || {}).tipo === 'turno')) return true; } if (localDe(p, s) !== T) return false; const a = ausenciaDe(p.id, s); return !!a && remanejoLinha(a); }
-function celula(p, s, T) { const d = diaEscala(s); if (localDe(p, s) !== T) return siglaDoTurno(localDe(p, s)); if (d.posto[p.id]) return d.posto[p.id]; const c = d.cod[p.id] || 'x'; return (siglaInfo(c) || {}).tipo === 'turno' ? 'x' : c; }
+function celula(p, s, T) { const d = diaEscala(s); if (localDe(p, s) !== T) return siglaDoTurno(localDe(p, s)); if (d.posto[p.id]) return (d.mostra && d.mostra[p.id]) || d.posto[p.id]; const c = d.cod[p.id] || 'x'; return (siglaInfo(c) || {}).tipo === 'turno' ? 'x' : c; }
 function turnoPorId(id) { return S.cfg.turnos.find((t) => t.id === id); }
 function janela(id) {
   const t = turnoPorId(id); if (!t) return [0, 0];
@@ -368,12 +369,12 @@ function simular(ate) {
   const c = _escCache;
   const ini = c.ini || addD(ancora(), 0);
   if (c.ate && ate <= c.ate) return c;
-  if (!c.dias) { c.ini = ini; c.dias = {}; c.ontem = {}; c.ultSup = {}; c.ate = addD(ini, -1); }
+  if (!c.dias) { c.ini = ini; c.dias = {}; c.ontem = {}; c.ultSup = {}; c.num = {}; c.num2 = {}; c.trabOntem = {}; c.supMes = {}; c.ate = addD(ini, -1); }
   const ativos = S.equipe.filter((p) => p.ativo !== false);
   for (let s = addD(c.ate, 1); s <= ate; s = addD(s, 1)) {
-    const fer = feriado(s), dia = { cod: {}, posto: {}, turno: {} };
-    const disp = {}, forc = {};
-    S.cfg.turnos.forEach((t) => { disp[t.id] = []; forc[t.id] = []; });
+    const fer = feriado(s), dia = { cod: {}, posto: {}, turno: {}, mostra: {} };
+    const disp = {}, forc = {}, forcP = {}, treino = {};
+    S.cfg.turnos.forEach((t) => { disp[t.id] = []; forc[t.id] = []; forcP[t.id] = []; treino[t.id] = []; });
     ativos.forEach((p) => {
       let cod = null, tReal = turnoEm(p, s), livre = false;
       const ov = S.ajustes[p.id + '|' + s];
@@ -387,15 +388,20 @@ function simular(ate) {
       } else if (!ciclo || (fer && S.cfg.feriadoModo === 'folga')) cod = 'x';
       else livre = true;
       if (ov) {
-        if (ehPosto(ov)) { dia.cod[p.id] = cod && siglaInfo(cod).tipo === 'turno' ? cod : ov; dia.posto[p.id] = ov; dia.turno[p.id] = tReal; if (disp[tReal]) forc[tReal].push(ov); return; }
+        if (ehPosto(ov)) { dia.cod[p.id] = cod && siglaInfo(cod).tipo === 'turno' ? cod : ov; dia.posto[p.id] = ov; dia.turno[p.id] = tReal; if (disp[tReal]) { forc[tReal].push(ov); forcP[tReal].push(p.id); } return; }
+        // códigos que trabalham e ocupam posto, mas aparecem com a sigla (ex.: TF no modelo da planilha)
+        if ((siglaInfo(ov) || {}).ocupaPosto && disp[tReal]) { dia.turno[p.id] = tReal; dia.mostra[p.id] = ov; disp[tReal].push(p.id); dia.cod[p.id] = ov; return; }
         cod = ov; livre = false;
       }
       dia.turno[p.id] = tReal;
       if (livre && disp[tReal]) { disp[tReal].push(p.id); dia.cod[p.id] = cod || '?'; }
-      else { dia.cod[p.id] = cod; dia.posto[p.id] = null; }
+      else { dia.cod[p.id] = cod; dia.posto[p.id] = null; if (cod && (siglaInfo(cod) || {}).tipo === 'treinamento' && treino[tReal]) treino[tReal].push(p.id); }
     });
+    const mesNovo = s.slice(8) === '01';
     S.cfg.turnos.forEach((t) => {
-      const st = setorDoTurno(t.id), P = princ(st), supOn = !!(st.sup && st.sup.ativo !== false), pref = supOn ? st.sup.prefixo : '', TR = (st.trab && st.trab.sigla) || 'TRAB';
+      const st = setorDoTurno(t.id);
+      if (st.distribuicao === 'planilha') { distribuirPlanilha(t, st, s, dia, disp[t.id], forcP[t.id], c, ativos, mesNovo); return; }
+      const P = princ(st), supOn = !!(st.sup && st.sup.ativo !== false), pref = supOn ? st.sup.prefixo : '', TR = (st.trab && st.trab.sigla) || 'TRAB';
       const d = disp[t.id], f = forc[t.id];
       const n = d.length + f.length;
       const need = Math.max(0, Math.min(n, P.length) - f.filter((x) => P.includes(x)).length);
@@ -422,11 +428,57 @@ function simular(ate) {
       resto.forEach((pid, j) => { dia.posto[pid] = melhor ? melhor[j] : null; });
       d.forEach((pid) => { if (siglaInfo(dia.cod[pid]).tipo !== 'turno') dia.cod[pid] = dia.posto[pid]; });
     });
-    ativos.forEach((p) => { c.ontem[p.id] = dia.posto[p.id] || dia.cod[p.id]; });
+    ativos.forEach((p) => {
+      c.ontem[p.id] = dia.posto[p.id] || dia.cod[p.id];
+      if (!dia.num || dia.num[p.id] == null) { c.num2[p.id] = c.num[p.id] || 0; c.num[p.id] = 0; c.trabOntem[p.id] = 0; }
+    });
     c.dias[s] = dia;
     c.ate = s;
   }
   return c;
+}
+// Distribuição no modelo da planilha de escala (ciclo com Índ.):
+// postos 1..n (SB01, SB02, Área); Área só com 3 ou mais pessoas. Quem trabalhou ontem gira
+// SB01 > SB02 > Área > SB01 (com 2 pessoas, SB01 <> SB02). Quem volta de folga ou de
+// ausência, ou saiu do SUP, ocupa o posto que ficou vago, na ordem da equipe. O SUP vai pra
+// quem tem a maior chave: quem foi SUP ontem ou anteontem e quem foi SUP mais vezes no mês
+// tem prioridade de posto. Treinamento (T) trabalha sem posto. TF ocupa posto e mostra TF.
+function numPosto(c, P, st) { const i = P.indexOf(c); if (i >= 0) return i + 1; const su = st.sup && st.sup.ativo !== false ? st.sup.prefixo : 'SUP'; if (c && c.startsWith(su)) { const k = +c.slice(su.length); return P.length + (k || 1); } return 0; }
+function distribuirPlanilha(t, st, s, dia, livres, forcados, c, ativos, mesNovo) {
+  const P = princ(st), nP = P.length, pref = st.sup && st.sup.ativo !== false ? st.sup.prefixo : 'SUP', dd = +s.slice(8);
+  const linhas = ativos.filter((p) => dia.turno[p.id] === t.id).sort((a, b) => ((a.ordem == null ? 999 : a.ordem) - (b.ordem == null ? 999 : b.ordem)) || a.nome.localeCompare(b.nome));
+  dia.num = dia.num || {};
+  const av = linhas.filter((p) => livres.includes(p.id) || forcados.includes(p.id));
+  const HD = av.length;
+  const sup = (pid) => (mesNovo || !c.supMes[pid]) ? 0 : c.supMes[pid];
+  const chave = (p) => { const idx = linhas.indexOf(p); return (3 - 2 * ((c.num[p.id] || 0) > nP) - ((c.num2[p.id] || 0) > nP)) * 10000 + (9 - sup(p.id)) * 100 + ((idx + dd) % 5); };
+  const KV = {};
+  av.forEach((p) => {
+    if (forcados.includes(p.id)) { KV[p.id] = numPosto(dia.posto[p.id], P, st); return; }
+    const k = chave(p), i = linhas.indexOf(p);
+    const jp = av.filter((q) => { const kq = chave(q); return kq < k || (kq === k && linhas.indexOf(q) < i); }).length;
+    const TL = c.num[p.id] || 0;
+    if (jp >= nP) KV[p.id] = jp + 1;
+    else if (!c.trabOntem[p.id]) KV[p.id] = 0;
+    else if (TL > nP || TL <= 0) KV[p.id] = 0;
+    else if (HD >= nP) KV[p.id] = (TL % nP) + 1;
+    else KV[p.id] = TL === 1 ? 2 : TL === 2 ? 1 : 0;
+  });
+  const vagas = []; for (let j = 1; j <= nP; j++) { if (j === nP && nP >= 3 && HD < nP) break; if (!av.some((p) => KV[p.id] === j)) vagas.push(j); }
+  let k0 = 0; let nSup = 0;
+  av.forEach((p) => {
+    let mb = KV[p.id];
+    if (!mb) { mb = k0 < vagas.length ? vagas[k0] : nP + (k0 - vagas.length) + 1; k0++; }
+    dia.num[p.id] = mb;
+    let post;
+    if (mb > nP) { nSup++; post = pref + nSup; } else post = P[mb - 1];
+    if (forcados.includes(p.id)) post = dia.posto[p.id];
+    dia.posto[p.id] = post;
+    if ((siglaInfo(dia.cod[p.id]) || {}).tipo !== 'turno') dia.cod[p.id] = dia.mostra[p.id] || post;
+    c.num2[p.id] = c.num[p.id] || 0; c.num[p.id] = mb; c.trabOntem[p.id] = 1;
+    c.supMes[p.id] = (mesNovo ? 0 : (c.supMes[p.id] || 0)) + (mb > nP ? 1 : 0);
+  });
+  linhas.forEach((p) => { if (!av.includes(p)) { dia.num[p.id] = (siglaInfo(dia.cod[p.id]) || {}).tipo === 'treinamento' ? -1 : 0; c.num2[p.id] = c.num[p.id] || 0; c.num[p.id] = dia.num[p.id]; c.trabOntem[p.id] = 0; if (mesNovo) c.supMes[p.id] = 0; } });
 }
 function diaEscala(s) { if (s < ancora()) return { cod: {}, posto: {}, turno: {} }; return simular(s).dias[s]; }
 function codigo(pid, s) { const d = diaEscala(s); return d.cod[pid] || 'x'; }
@@ -868,6 +920,8 @@ M.importarEscala = () => {
 function ieAplicar(pl) {
   const l = pl.lido, st = pl.stBase, nome = (ap) => ieNorm(ap);
   if (l.blocos.length) st.ciclo = { nome: l.blocos.map((b) => b[0] + 'x' + b[1]).join(' '), blocos: l.blocos };
+  st.distribuicao = 'planilha';
+  ['TF', 'CIL'].forEach((k) => { const x = S.cfg.siglas.find((y) => y.sigla === k); if (x) x.ocupaPosto = true; });
   let tAdm = pl.admTurno;
   if (!tAdm && l.pessoas.some((r) => r.turno === 'ADM')) {
     const sid = 's' + uid();
@@ -879,6 +933,7 @@ function ieAplicar(pl) {
   const segunda = addD(l.inicio, -((dow(l.inicio) + 6) % 7));
   const porNome = {};
   const aplicar = (p, r, alvo) => {
+    p.ordem = l.pessoas.indexOf(r);
     p.turno = alvo === 'ADM' ? tAdm.id : alvo;
     p.historicoTurno = [];
     p.inicios = [];
