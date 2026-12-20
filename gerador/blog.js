@@ -32,7 +32,7 @@ const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 const dataPost = iso => { const [a, m, d] = iso.split('-').map(Number); return `${d} de ${MESES[m - 1]} de ${a}`; };
 const slugCat = c => c.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const ORDEM_CATS = ['Brasil', 'Mundo', 'Economia', 'Tecnologia', 'Trabalho', 'Dia a dia', 'Produtividade', 'Dicas do app'];
+const ORDEM_CATS = ['Rotina', 'Trabalho', 'Resiliência', 'Dicas do app'];
 const CATS = [...new Set([...ORDEM_CATS, ...POSTS.map(p => p.categoria)])].filter(c => POSTS.some(p => p.categoria === c));
 const hojeBR = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 const ehNovo = p => p.data >= new Date(Date.now() - 3 * 3600e3 - 2 * 86400e3).toISOString().slice(0, 10);
@@ -94,12 +94,11 @@ const newsletterBox = (origem, titulo = 'Receba as matérias no seu e-mail') => 
 </div>`;
 
 const editorias = ativa => `<nav class="editorias" aria-label="Editorias"><div class="wrap">
-  <a class="ed${ativa ? '' : ' ativa'}" href="/blog/"><span class="pulso"></span>Últimas</a>
   ${CATS.map(c => `<a class="ed${ativa === c ? ' ativa' : ''}" href="/blog/categoria/${slugCat(c)}">${esc(c)}</a>`).join('\n  ')}
 </div></nav>`;
 
 const letreiro = () => `<div class="letreiro" aria-label="Últimas matérias"><div class="wrap">
-  <span class="letreiro-rot">Agora</span>
+  <span class="letreiro-rot">Últimas</span>
   <div class="letreiro-trilho"><div class="letreiro-fita">
     ${[...POSTS.slice(0, 6), ...POSTS.slice(0, 6)].map((p, i) => `<a href="/blog/${p.slug}"${i >= 6 ? ' aria-hidden="true" tabindex="-1"' : ''}>${esc(p.titulo)}</a>`).join('\n    ')}
   </div></div>
