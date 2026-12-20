@@ -136,7 +136,7 @@ const RECURSOS = [
 ];
 const faixaRecursos = () => `<section class="sec"><div class="wrap">
   <div class="sec-topo"><h2>Recursos do BeepDo</h2>
-    <div class="setas"><button type="button" data-rola="-1" aria-label="Anterior">‹</button><button type="button" data-rola="1" aria-label="Próximo">›</button></div>
+    <div class="setas"><button type="button" data-rola="-1" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" data-rola="1" aria-label="Próximo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block"><path d="M9 18l6-6-6-6"/></svg></button></div>
   </div>
   <div class="rola" data-rola-alvo>
     ${RECURSOS.map(([e, t, d]) => `<a class="rec" href="/#recursos"><span class="rec-ico">${e}</span><b>${t}</b><span>${d}</span></a>`).join('\n    ')}
