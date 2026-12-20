@@ -9,7 +9,7 @@ module.exports = [
     titulo: 'Domingo à noite: 15 minutos para organizar a semana inteira',
     resumo: 'Uma revisão rápida no domingo evita a sensação de começar a segunda correndo atrás. Veja o roteiro de 15 minutos para planejar a semana.',
     data: '2026-09-26',
-    categoria: 'Produtividade',
+    categoria: 'Rotina',
     leitura: 4,
     capa: { emoji: '🗓️', de: '#6D4AE0', para: '#3B6FE0' },
     corpo: `
@@ -42,7 +42,7 @@ module.exports = [
     titulo: 'Trabalho e vida pessoal na mesma lista: como separar sem se perder',
     resumo: 'Relatório, mercado, reunião e consulta do filho disputam o mesmo espaço na cabeça. Veja como organizar tudo junto, mas sem misturar.',
     data: '2026-09-26',
-    categoria: 'Dia a dia',
+    categoria: 'Rotina',
     leitura: 4,
     capa: { emoji: '⚖️', de: '#1F9D63', para: '#6D4AE0' },
     corpo: `
@@ -144,7 +144,7 @@ module.exports = [
     titulo: 'Rotina de quem trabalha por turno: como se organizar quando cada semana é diferente',
     resumo: 'Folga no meio da semana, turno da noite, escala que muda. Veja como organizar contas, compromissos e descanso quando a rotina não é de segunda a sexta.',
     data: '2026-09-26',
-    categoria: 'Dia a dia',
+    categoria: 'Rotina',
     leitura: 5,
     capa: { emoji: '🌙', de: '#3B3F8F', para: '#6D4AE0' },
     corpo: `
@@ -225,7 +225,7 @@ module.exports = [
     titulo: 'Carga mental: o peso invisível de ter que lembrar de tudo',
     resumo: 'Conta pra pagar, reunião, mercado, consulta do filho, aniversário da mãe. Lembrar de tudo cansa tanto quanto fazer. Veja como aliviar esse peso.',
     data: '2026-09-26',
-    categoria: 'Dia a dia',
+    categoria: 'Resiliência',
     leitura: 5,
     capa: { emoji: '🧠', de: '#8B5CF6', para: '#E05AA8' },
     corpo: `
@@ -259,7 +259,7 @@ module.exports = [
     titulo: 'Tudo atrasado? Um plano de 5 passos para recuperar o controle',
     resumo: 'Quando as pendências se acumulam, dá vontade de fugir da lista. Veja um plano prático para sair do atraso sem se afogar, passo a passo.',
     data: '2026-09-25',
-    categoria: 'Produtividade',
+    categoria: 'Resiliência',
     leitura: 6,
     capa: { emoji: '🧭', de: '#1F9D63', para: '#3B6FE0' },
     corpo: `
@@ -341,7 +341,7 @@ module.exports = [
     titulo: 'Como parar de esquecer tarefas: o método dos 3 avisos',
     resumo: 'Anotar não basta: o que faz uma tarefa acontecer é ser lembrado na hora certa. Veja como combinar aviso antecipado, alarme e revisão do dia.',
     data: '2026-09-26',
-    categoria: 'Produtividade',
+    categoria: 'Rotina',
     leitura: 5,
     capa: { emoji: '⏰', de: '#6D4AE0', para: '#B25AE0' },
     corpo: `
@@ -380,7 +380,7 @@ module.exports = [
     titulo: 'Tarefas recorrentes: coloque a rotina no automático',
     resumo: 'Contas, remédios, faxina, relatórios: o que se repete não precisa ser anotado toda semana. Aprenda a criar tarefas recorrentes que se renovam sozinhas.',
     data: '2026-09-24',
-    categoria: 'Dia a dia',
+    categoria: 'Rotina',
     leitura: 4,
     capa: { emoji: '🔁', de: '#1F9D63', para: '#3DB8A8' },
     corpo: `
@@ -447,7 +447,7 @@ module.exports = [
     titulo: 'Projetos: transforme metas grandes em passos pequenos',
     resumo: 'Reforma, viagem, mudança, TCC: metas grandes travam porque parecem uma tarefa só. Veja como quebrar em passos pequenos e acompanhar o progresso.',
     data: '2026-09-20',
-    categoria: 'Produtividade',
+    categoria: 'Trabalho',
     leitura: 5,
     capa: { emoji: '🎯', de: '#3B6FE0', para: '#6D4AE0' },
     corpo: `
