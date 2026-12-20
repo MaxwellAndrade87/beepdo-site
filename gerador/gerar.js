@@ -478,15 +478,13 @@ for (const b of document.querySelectorAll('.olho')) b.addEventListener('click', 
   b.querySelector('svg').innerHTML = ver ? '${OLHO_ABERTO}' : '${OLHO_FECHADO}';
 });
 $('confirma').addEventListener('input', () => { $('erro').textContent = $('confirma').value && $('confirma').value !== $('senha').value ? 'As senhas não são iguais.' : ''; });
-(async () => {
-  const token = q.get('token_hash');
-  if (!token) return mostrar('erro');
-  try {
-    const { error } = await sb.auth.verifyOtp({ token_hash: token, type: 'recovery' });
-    mostrar(error ? 'erro' : 'form');
-    if (!error) setTimeout(() => $('senha').focus(), 50);
-  } catch { mostrar('erro'); }
-})();
+// O link só é "gasto" quando a pessoa salva a nova senha. Abrir a página
+// não valida nada: assim, a pré-visualização do app de e-mail, um antivírus
+// que abre o link antes ou a página carregando duas vezes não queimam o link.
+const token = q.get('token_hash');
+let validado = false;
+if (!token) mostrar('erro');
+else { mostrar('form'); setTimeout(() => $('senha').focus(), 50); }
 $('form').addEventListener('submit', async (e) => {
   e.preventDefault();
   const s1 = $('senha').value, s2 = $('confirma').value;
@@ -494,6 +492,11 @@ $('form').addEventListener('submit', async (e) => {
   if (s1 !== s2) { $('erro').textContent = 'As senhas não são iguais.'; return; }
   $('erro').textContent = ''; $('salvar').disabled = true; $('salvar').textContent = 'Salvando…';
   try {
+    if (!validado) {
+      const v = await sb.auth.verifyOtp({ token_hash: token, type: 'recovery' });
+      if (v.error) { mostrar('erro'); return; }
+      validado = true;
+    }
     const { error } = await sb.auth.updateUser({ password: s1 });
     if (error) { $('erro').textContent = traduz(error.message); return; }
     mostrar('ok'); sb.auth.signOut({ scope: 'local' }).catch(() => {});
