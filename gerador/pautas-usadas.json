@@ -52,5 +52,14 @@
   "categoria": "Rotina",
   "slug": "encerrar-expediente-ritual-desligar",
   "data": "2026-12-21"
+ },
+ {
+  "chave": "Rápido e Devagar|A falácia do planejamento: por que tudo demora mais que o previsto|quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "livro": "Rápido e Devagar",
+  "ideia": "A falácia do planejamento: por que tudo demora mais que o previsto",
+  "contexto": "quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "categoria": "Trabalho",
+  "slug": "falacia-planejamento-tempo-real",
+  "data": "2026-12-22"
  }
 ]
