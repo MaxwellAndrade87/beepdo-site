@@ -88,5 +88,14 @@
   "categoria": "Trabalho",
   "slug": "testar-ideias-trabalho",
   "data": "2026-12-22"
+ },
+ {
+  "chave": "Obrigado pelo Feedback|Separar o recado de quem deu o recado|quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "livro": "Obrigado pelo Feedback",
+  "ideia": "Separar o recado de quem deu o recado",
+  "contexto": "quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "categoria": "Trabalho",
+  "slug": "como-receber-criticas-trabalho",
+  "data": "2026-12-22"
  }
 ]
