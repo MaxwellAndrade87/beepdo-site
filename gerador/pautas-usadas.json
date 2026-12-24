@@ -142,5 +142,14 @@
   "categoria": "Trabalho",
   "slug": "ritual-foco-trabalho",
   "data": "2026-12-24"
+ },
+ {
+  "chave": "A Arte de Fazer Acontecer|A revisão semanal que mantém tudo sob controle|quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "livro": "A Arte de Fazer Acontecer",
+  "ideia": "A revisão semanal que mantém tudo sob controle",
+  "contexto": "quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "categoria": "Rotina",
+  "slug": "revisao-semanal-conferir-pendencias",
+  "data": "2026-12-24"
  }
 ]
