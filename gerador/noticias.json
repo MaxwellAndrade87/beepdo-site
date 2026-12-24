@@ -1,5 +1,34 @@
 [
  {
+  "slug": "ritual-foco-trabalho",
+  "data": "2026-12-24",
+  "hora": "14:11",
+  "categoria": "Trabalho",
+  "titulo": "Ritual de foco: como começar tarefas que pedem atenção",
+  "resumo": "Um ritual de foco ajuda a sair do atendimento e entrar nas tarefas que pedem atenção. Veja como adaptar esse começo à rotina do seu negócio.",
+  "leitura": 4,
+  "capa": {
+   "emoji": "🎯",
+   "de": "#0E7490",
+   "para": "#14A3C2"
+  },
+  "imagemPrompt": "Fotografia realista de uma costureira brasileira de aproximadamente 45 anos em um pequeno ateliê de bairro, com bancada de madeira, máquina de costura sem marca e tecidos ao fundo. Ela está sentada, começando a conferir com uma fita métrica uma peça de roupa apoiada na bancada, com expressão tranquila e atenta. Luz natural entrando por uma janela lateral, ambiente simples, usado e bem cuidado, enquadramento horizontal. Sem texto, letras, números legíveis, logotipos, marcas, capas de livros ou telas visíveis.",
+  "imagemAlt": "Imagem ilustrativa: Ritual de foco: como começar tarefas que pedem atenção",
+  "palavrasChave": [
+   "ritual de foco",
+   "concentração no trabalho",
+   "trabalho autônomo",
+   "pequenos negócios",
+   "rotina de trabalho"
+  ],
+  "livro": {
+   "titulo": "Trabalho Focado",
+   "autor": "Cal Newport"
+  },
+  "automatico": true,
+  "corpo": "<p>Você senta para preparar um orçamento, mas ainda está pensando no pedido que acabou de entregar. Abre a planilha, confere uma mensagem e perde o fio antes mesmo de começar. Um <strong>ritual de foco</strong> pode ajudar nessa passagem entre resolver o que aparece e trabalhar em algo que exige atenção contínua.</p><p>Para quem toca um pequeno comércio ou trabalha por conta própria, nem sempre existe uma sala silenciosa ou uma manhã livre. A proposta não é esperar esse cenário. É ter um jeito curto e repetível de entrar na tarefa, mesmo dentro de uma rotina movimentada.</p><h2>O ritual prepara o começo, não faz o trabalho por você</h2><p>Atender um cliente, negociar com um fornecedor e revisar uma encomenda exigem tipos diferentes de atenção. Quando você passa de uma atividade para outra, pode continuar repassando mentalmente a conversa anterior, mesmo já estando diante de outro serviço.</p><p>Um ritual de entrada ajuda a dar um contorno para essa mudança. Você identifica o trabalho que vai fazer, estabelece até onde pretende avançar e executa uma primeira ação concreta. Assim, o começo deixa de depender daquela sensação incerta de estar pronto.</p><p>Não é uma fórmula para produzir sem distração. É uma maneira de reduzir as decisões que costumam se acumular na largada: por onde entrar, o que consultar e o que seria um avanço suficiente naquele período.</p><h2>Monte uma sequência curta para entrar na tarefa</h2><p>O ritual precisa ser mais simples que o trabalho. Se virar uma preparação cheia de exigências, corre o risco de ocupar justamente o tempo que deveria proteger. Experimente esta sequência:</p><ol><li><strong>Diga qual trabalho começa agora.</strong> Seja específico. Em vez de cuidar das encomendas, defina conferir as medidas da encomenda da cliente antes do corte.</li><li><strong>Estabeleça um resultado para esse período.</strong> Pode ser terminar uma conferência, escrever a primeira versão de uma proposta ou revisar uma parte do catálogo. Não precisa concluir o serviço inteiro.</li><li><strong>Consulte apenas o necessário para começar.</strong> Abra o pedido, a ficha ou o arquivo correspondente. A ideia é entrar no conteúdo do trabalho, não fazer uma organização geral.</li><li><strong>Execute a primeira ação visível.</strong> Compare a primeira medida, escreva o primeiro parágrafo ou confira o primeiro item. O ritual termina quando o trabalho começa.</li></ol><p>Você pode registrar essa sequência até conhecê-la bem. Mas não precisa seguir um roteiro rígido: mantenha somente o que ajuda a atravessar o começo sem ficar rodando em volta da tarefa.</p><h2>Como isso cabe na rotina de um pequeno negócio</h2><p>Imagine uma costureira que precisa revisar uma encomenda entre dois atendimentos. Ela tem um intervalo previsto, mas costuma gastar boa parte dele relendo conversas e tentando lembrar onde parou.</p><p>Seu ritual pode ser abrir a ficha da peça, definir que vai conferir as medidas antes do corte e começar pela primeira comparação. Ela não precisa resolver todas as encomendas nem reorganizar o ateliê para aproveitar aquele período.</p><p>Um eletricista pode fazer algo parecido ao preparar uma proposta depois das visitas: abrir as anotações daquele serviço, definir quais informações vai transformar em texto e escrever a descrição inicial. <strong>O formato se repete, mas o conteúdo acompanha o trabalho.</strong></p><h2>Combine o ritual com as interrupções reais</h2><p>Quem fica sozinho no balcão não pode simplesmente deixar de atender. Por isso, escolha um período compatível com a operação e saiba quais situações exigem interromper. A concentração precisa caber na responsabilidade que você tem, não competir com ela.</p><p>Se houver alguém dividindo o atendimento, combine antes quem ficará disponível naquele intervalo. Se estiver sozinho, procure uma janela em que seja possível avançar em uma parte delimitada, sem depender de silêncio absoluto.</p><p>Quando uma interrupção acontecer, deixe uma indicação curta do ponto de retorno, como conferir o item seguinte da ficha. Na volta, use essa indicação e retome a primeira ação possível. Não é necessário repetir toda a preparação nem tratar a interrupção como fracasso.</p><h2>No BeepDo</h2><ul><li><strong>Guarde seu roteiro nas notas de uma tarefa.</strong> Registre o trabalho, o resultado esperado para aquele período e a primeira ação concreta. Consulte na hora de começar.</li><li><strong>Reserve um horário com um lembrete comum.</strong> Crie uma tarefa com data, hora e aviso antecipado para lembrar do período combinado, sem depender de olhar o relógio.</li><li><strong>Use o Modo Foco depois da preparação.</strong> Inicie um bloco de concentração quando já souber o que vai executar. O bloco dá um limite ao período, enquanto seu roteiro orienta a entrada no serviço.</li></ul><p class=\"ref\">Ideia inspirada no livro <em>Trabalho Focado</em>, de Cal Newport.</p><blockquote>Um começo claro não elimina a correria, mas ajuda você a não entrar na tarefa carregando o dia inteiro.</blockquote>"
+ },
+ {
   "slug": "pausas-curtas-recuperar-rendimento",
   "data": "2026-12-23",
   "hora": "23:29",
