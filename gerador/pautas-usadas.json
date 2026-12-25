@@ -178,5 +178,14 @@
   "categoria": "Rotina",
   "slug": "equilibrio-familiar-atencao-por-fases",
   "data": "2026-12-25"
+ },
+ {
+  "chave": "Hábitos Atômicos|Nunca falhar duas vezes seguidas|estudantes que trabalham e estudam ao mesmo tempo",
+  "livro": "Hábitos Atômicos",
+  "ideia": "Nunca falhar duas vezes seguidas",
+  "contexto": "estudantes que trabalham e estudam ao mesmo tempo",
+  "categoria": "Resiliência",
+  "slug": "retomar-estudos-sem-compensar-faltas",
+  "data": "2026-12-25"
  }
 ]
