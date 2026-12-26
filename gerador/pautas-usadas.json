@@ -214,5 +214,14 @@
   "categoria": "Resiliência",
   "slug": "circulo-influencia-acao-cotidiana",
   "data": "2026-12-26"
+ },
+ {
+  "chave": "Engula Esse Sapo|Planejar o dia seguinte na noite anterior|profissionais de saúde e plantonistas",
+  "livro": "Engula Esse Sapo",
+  "ideia": "Planejar o dia seguinte na noite anterior",
+  "contexto": "profissionais de saúde e plantonistas",
+  "categoria": "Rotina",
+  "slug": "planejar-dia-seguinte-antes-plantao",
+  "data": "2026-12-26"
  }
 ]
