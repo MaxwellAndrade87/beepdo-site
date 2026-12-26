@@ -1,5 +1,34 @@
 [
  {
+  "slug": "faxina-digital-celular-primeiro-emprego",
+  "data": "2026-12-25",
+  "hora": "23:15",
+  "categoria": "Rotina",
+  "titulo": "Faxina digital: escolha o que merece ficar no celular",
+  "resumo": "Faça uma faxina digital no celular e descubra o que manter, silenciar ou remover, com passos simples para a rotina de quem está no primeiro emprego.",
+  "leitura": 4,
+  "capa": {
+   "emoji": "📱",
+   "de": "#6D4AE0",
+   "para": "#3B6FE0"
+  },
+  "imagemPrompt": "Fotografia realista de uma jovem brasileira de aproximadamente 21 anos, auxiliar de loja no primeiro emprego, sentada à mesa de uma cozinha simples e bem cuidada de um apartamento brasileiro. Ela segura o celular e toca na tela enquanto avalia os aplicativos, com expressão tranquila e decidida. Usa camiseta lisa sem marca, com uma mochila simples na cadeira ao lado. Luz natural de fim de tarde, enquadramento lateral mostrando a pessoa e o ambiente, com a tela do celular voltada para ela e sem conteúdo legível. Pessoa fictícia com aparência cotidiana, sem celebridades, sem capas de livros, sem texto, letras, logotipos ou marcas em qualquer objeto.",
+  "imagemAlt": "Imagem ilustrativa: Faxina digital: escolha o que merece ficar no celular",
+  "palavrasChave": [
+   "faxina digital",
+   "organização do celular",
+   "minimalismo digital",
+   "primeiro emprego",
+   "rotina"
+  ],
+  "livro": {
+   "titulo": "Minimalismo Digital",
+   "autor": "Cal Newport"
+  },
+  "automatico": true,
+  "corpo": "<p>Uma faxina digital não precisa terminar com o celular vazio. Para quem está no primeiro emprego, o aparelho pode reunir o aplicativo da escala, o banco, o trajeto de ônibus e vários grupos. A proposta é separar o que tem uma função na sua vida do que continua ali apenas porque você nunca decidiu tirar.</p><p>A ideia do minimalismo digital é escolher a tecnologia pelo que ela ajuda você a fazer. Em vez de aceitar cada aplicativo e cada aviso como parte obrigatória do pacote, vale perguntar: isso merece espaço na minha rotina?</p><h2>Antes de apagar, descubra para que cada app serve</h2><p>Imagine alguém que começou a trabalhar numa loja. No celular, essa pessoa consulta o transporte, recebe informações da equipe e conversa com a família. Também acumula aplicativos de vagas, jogos que não abre e lojas que mandam ofertas desde uma compra antiga.</p><p>Colocar tudo no mesmo saco não ajuda. Um aplicativo pode ser pouco usado e ainda assim ser necessário, como o que permite acessar um documento. Outro pode ser aberto várias vezes por dia sem entregar algo que a pessoa realmente queira.</p><p><strong>O critério não é apenas quanto você usa, mas para que usa.</strong> Diversão e conversa também são motivos legítimos. Você não precisa transformar o celular numa ferramenta exclusiva de trabalho para fazer boas escolhas.</p><h2>Separe o necessário, o escolhido e o que sobrou</h2><p>Abra a lista de aplicativos instalados e avalie um por um. Para começar sem complicar, distribua mentalmente cada aplicativo entre três grupos:</p><ul><li><strong>Necessário:</strong> tem uma função concreta, como consultar a escala, acessar serviços públicos ou encontrar o caminho até o trabalho.</li><li><strong>Escolhido:</strong> você quer manter porque aproveita de verdade, como ouvir música no ônibus ou conversar com amigos.</li><li><strong>Sem função atual:</strong> ficou de uma seleção de emprego, de uma promoção ou de uma curiosidade que passou.</li></ul><p>No último grupo, procure candidatos à remoção. Antes de desinstalar, confira se há arquivos importantes e se você sabe como recuperar o acesso à conta. Apagar o aplicativo não significa necessariamente encerrar uma conta ou cancelar um serviço.</p><p>Se o aparelho ou o aplicativo for da empresa, confirme as regras com a pessoa responsável. No primeiro emprego, perguntar se uma ferramenta ainda é necessária é melhor do que remover um acesso usado pela equipe.</p><h2>Decida também como cada aplicativo pode chamar você</h2><p>Manter um aplicativo não obriga você a aceitar todos os avisos dele. Um app de compras pode continuar instalado para quando houver uma necessidade, sem anunciar ofertas na tela. Uma rede social pode ficar disponível sem avisar sobre cada curtida.</p><p>Entre nas configurações de notificações e examine o que cada aplicativo pode enviar. Quando houver essa opção, preserve os avisos úteis e desligue categorias promocionais ou sugestões. Se não houver separação, decida se aquele aplicativo realmente precisa notificar você.</p><p>Para ferramentas do trabalho, confirme quais comunicações exigem acompanhamento durante o expediente. Não presuma que todo aviso seja obrigatório, mas também não silencie um canal necessário sem entender como ele é usado.</p><p>Essa escolha funciona porque muda o padrão: <strong>o aplicativo continua disponível, mas deixa de decidir sozinho quando chamar sua atenção.</strong> É diferente de tentar ignorar, na força de vontade, tudo o que aparece.</p><h2>Teste a mudança antes de tornar definitiva</h2><p>Se estiver em dúvida sobre um aplicativo pessoal, experimente desinstalá-lo por alguns dias, depois de conferir seus dados e acessos. Observe se surgiu uma necessidade concreta ou apenas o movimento automático de procurar o ícone.</p><p>Talvez você perceba que usa uma rede só para acompanhar uma atividade do bairro. Nesse caso, pode escolher uma forma de acesso que atenda a essa finalidade, sem manter todos os recursos e avisos ligados. O importante é definir o uso que faz sentido para você.</p><p>Se precisar reinstalar, tudo bem. A experiência não é uma prova de disciplina. Ela serve para trocar uma escolha antiga, feita sem pensar muito, por uma decisão atual e consciente.</p><h2>No BeepDo</h2><ul><li>Crie uma tarefa chamada <strong>Fazer a faxina digital</strong>, com data e hora. Nas notas, registre os aplicativos sobre os quais você ainda precisa decidir.</li><li>Para um aplicativo removido em teste, crie uma tarefa alguns dias depois: <strong>Decidir se preciso reinstalar</strong>. Use as notas para registrar qual função fez falta, se alguma.</li><li>Se precisar confirmar o uso de uma ferramenta da empresa, crie uma tarefa com lembrete comum por notificação para perguntar à pessoa responsável no próximo expediente.</li></ul><p class=\"ref\">Ideia inspirada no livro <em>Minimalismo Digital</em>, de Cal Newport.</p><blockquote>Seu celular pode carregar muita coisa sem que tudo precise fazer parte da sua vida.</blockquote>"
+ },
+ {
   "slug": "decidir-cansado-quando-esperar",
   "data": "2026-12-25",
   "hora": "19:43",
