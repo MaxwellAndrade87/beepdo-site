@@ -1,5 +1,34 @@
 [
  {
+  "slug": "tempo-para-lazer-agenda",
+  "data": "2026-12-27",
+  "hora": "13:55",
+  "categoria": "Rotina",
+  "titulo": "Tempo para lazer: reserve um horário que também é seu",
+  "resumo": "Reservar tempo para lazer ajuda a não deixar a diversão sempre por último. Veja como abrir espaço na agenda, mesmo com plantões e imprevistos.",
+  "leitura": 4,
+  "capa": {
+   "emoji": "🎸",
+   "de": "#6D4AE0",
+   "para": "#3B6FE0"
+  },
+  "imagemPrompt": "Fotografia realista de uma mulher brasileira comum, com cerca de 38 anos, técnica de enfermagem em seu dia de folga, usando camiseta lisa e calça confortável, sentada na pequena varanda de uma casa brasileira simples e bem cuidada. Ela toca um violão sem marca visível, com expressão tranquila e um leve sorriso, aproveitando a atividade por prazer. Algumas plantas em vasos e uma cadeira vazia compõem o ambiente, com luz natural de fim de tarde. Aparência espontânea, sem pose publicitária. Sem texto, letras, logotipos, marcas, capas de livros ou telas visíveis. Pessoa fictícia, sem semelhança intencional com pessoas reais.",
+  "imagemAlt": "Imagem ilustrativa: Tempo para lazer: reserve um horário que também é seu",
+  "palavrasChave": [
+   "tempo para lazer",
+   "lazer na agenda",
+   "rotina de plantão",
+   "vida fora do trabalho",
+   "organização pessoal"
+  ],
+  "livro": {
+   "titulo": "Indistraível",
+   "autor": "Nir Eyal"
+  },
+  "automatico": true,
+  "corpo": "<p>Ter tempo para lazer parece simples até você sair do plantão, pegar o ônibus, passar no mercado e encontrar roupa acumulada em casa. Quando finalmente sobra um espaço, já ficou tarde para quase tudo. A vontade de fazer algo gostoso acaba empurrada para uma folga que nunca chega do jeito imaginado.</p><p>Uma saída é mudar o lugar do lazer na organização: em vez de esperar que ele caiba nas sobras, reservar um horário para ele. Não para transformar diversão em obrigação, mas para reconhecer que a sua vida também precisa aparecer na agenda.</p><h2>Lazer não precisa esperar a lista acabar</h2><p>Imagine uma técnica de enfermagem que gosta de cuidar das plantas ouvindo música. Toda folga ela pensa em fazer isso depois de resolver a casa. Só que sempre aparece outra coisa: limpar a geladeira, buscar uma encomenda, adiantar a comida.</p><p>O problema não é falta de interesse nas plantas. É que as obrigações têm um pedido claro, enquanto o lazer fica num vago quando der. Reservar um período muda essa disputa: você passa a enxergar que aquele espaço já tem um destino escolhido.</p><p>Essa é uma ideia importante de <em>Indistraível</em>, de Nir Eyal: decidir com antecedência como usar o tempo ajuda a aproximar a rotina daquilo que importa para você. Aqui, isso significa dar lugar ao prazer de viver, sem exigir que ele melhore seu desempenho no próximo plantão.</p><h2>Escolha uma diversão que caiba na sua vida real</h2><p>Não precisa ser passeio caro, viagem ou programa que renda foto. Pode ser jogar bola na quadra do bairro, fazer crochê, assistir a uma comédia ou tomar café com um amigo na padaria. O critério é ter vontade, não parecer interessante para os outros.</p><p>Também vale separar lazer de serviço disfarçado. Fazer uma receita pode ser diversão para quem gosta de cozinhar. Preparar todas as marmitas da semana por necessidade é outra coisa, mesmo que aconteça em casa e com música ao fundo.</p><p>Para quem trabalha por escala, a escolha precisa conversar com o horário disponível. Um cinema depois de uma noite inteira trabalhando talvez não seja uma boa combinação. Melhor escolher uma janela em que você consiga aproveitar, sem disputar espaço com o sono ou com necessidades básicas.</p><h2>Como colocar o lazer na agenda sem engessar a folga</h2><ol><li><strong>Escolha uma atividade concreta.</strong> Troque aproveitar a vida por algo reconhecível, como caminhar na praça com o cachorro sem pressa ou tocar violão. Fica mais fácil reservar espaço quando você sabe para quê.</li><li><strong>Defina começo e limite aproximado.</strong> Pode ser quarta-feira, das 16h às 17h, para desenhar. Esse limite serve para enxergar o espaço necessário, não para encerrar a diversão no segundo exato.</li><li><strong>Considere o que vem antes e depois.</strong> Se o programa exige deslocamento, esse trajeto também ocupa tempo. Marcar um encontro logo após a saída do hospital, sem contar a passagem em casa, pode tornar o plano inviável.</li><li><strong>Comece com uma reserva possível.</strong> Não é necessário preencher todas as folgas. Escolha um programa que tenha chance real de acontecer e experimente antes de aumentar os compromissos.</li></ol><p>Deixe também algum espaço sem destino. A proposta não é administrar cada minuto livre, mas impedir que todas as horas disponíveis sejam ocupadas automaticamente por obrigações.</p><h2>Imprevistos mudam o horário, não apagam a vontade</h2><p>A troca de plantão veio em cima da hora? Choveu no dia da caminhada? Ajustar o combinado faz parte. Você pode procurar outra janela ou escolher uma alternativa que ainda dê vontade de fazer, sem tratar a mudança como fracasso.</p><p>O cuidado é perceber quando o lazer vira sempre o primeiro item cortado, mesmo sem uma necessidade concreta. Antes de ocupar aquele período com mais uma pendência, pergunte se ela realmente precisa daquele horário ou se apenas encontrou um espaço aparentemente vazio.</p><p>E, se chegar a hora e você preferir outro programa, tudo bem rever a escolha. <strong>A agenda deve proteger sua liberdade, não criar uma dívida de diversão.</strong></p><h2>No BeepDo</h2><ul><li>Crie uma tarefa com data e hora para o programa escolhido. Nas notas, registre detalhes úteis, como o local e o horário combinado com um amigo.</li><li>Consulte o <strong>Meu dia</strong> para visualizar esse compromisso na linha do tempo, junto dos demais horários, e perceber possíveis conflitos.</li><li>Use um lembrete comum por notificação, com aviso antecipado, para lembrar de se preparar ou sair de casa sem correria.</li></ul><p class=\"ref\">Ideia inspirada no livro <em>Indistraível</em>, de Nir Eyal.</p><blockquote>Seu tempo livre não precisa estar vazio para merecer respeito.</blockquote>"
+ },
+ {
   "slug": "comunicacao-equipe-explique-motivo",
   "data": "2026-12-26",
   "hora": "22:26",

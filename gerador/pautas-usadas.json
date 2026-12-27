@@ -241,5 +241,14 @@
   "categoria": "Trabalho",
   "slug": "comunicacao-equipe-explique-motivo",
   "data": "2026-12-26"
+ },
+ {
+  "chave": "Indistraível|Reservar tempo na agenda até para o lazer|profissionais de saúde e plantonistas",
+  "livro": "Indistraível",
+  "ideia": "Reservar tempo na agenda até para o lazer",
+  "contexto": "profissionais de saúde e plantonistas",
+  "categoria": "Rotina",
+  "slug": "tempo-para-lazer-agenda",
+  "data": "2026-12-27"
  }
 ]
