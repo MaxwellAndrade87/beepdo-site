@@ -277,5 +277,14 @@
   "categoria": "Trabalho",
   "slug": "resolver-problemas-fabrica",
   "data": "2026-12-27"
+ },
+ {
+  "chave": "Opção B|Resiliência se constrói em grupo, não sozinho|quem trabalha de casa (home office)",
+  "livro": "Opção B",
+  "ideia": "Resiliência se constrói em grupo, não sozinho",
+  "contexto": "quem trabalha de casa (home office)",
+  "categoria": "Resiliência",
+  "slug": "resiliencia-coletiva-home-office",
+  "data": "2026-12-27"
  }
 ]
