@@ -187,3 +187,7 @@ a:hover .foto{transform:scale(1.04)}
   .destaques{gap:14px}
 }
 @media (prefers-reduced-motion:reduce){.letreiro-fita,.pulso{animation:none}.foto{transition:none}}
+
+.materia .post-corpo ul.levar{list-style:none;padding:18px 20px;margin:12px 0 22px;border-radius:14px;background:var(--acs,#EEEAF9);border-left:4px solid var(--ac,#5E3FF2);display:flex;flex-direction:column;gap:10px}
+.materia .post-corpo ul.levar li{margin:0}
+.materia .post-corpo ul.levar strong{color:var(--ac,#5E3FF2)}
