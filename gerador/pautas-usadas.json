@@ -268,5 +268,14 @@
   "categoria": "Rotina",
   "slug": "mudar-habitos-trocando-rotina",
   "data": "2026-12-27"
+ },
+ {
+  "chave": "Conversas Difíceis|Trocar a busca pelo culpado pela busca da solução|operadores e técnicos de fábrica e indústria",
+  "livro": "Conversas Difíceis",
+  "ideia": "Trocar a busca pelo culpado pela busca da solução",
+  "contexto": "operadores e técnicos de fábrica e indústria",
+  "categoria": "Trabalho",
+  "slug": "resolver-problemas-fabrica",
+  "data": "2026-12-27"
  }
 ]
