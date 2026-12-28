@@ -90,6 +90,8 @@ ESTILO (a pegada de um bom livro de reflexão e propósito, sem religião)
 - Ligue a ideia a sentido e propósito: por que aquilo importa na vida da pessoa, não só como fazer.
 - Use pequenas frases de virada entre as partes (ex.: "E aqui está o ponto." / "Mas existe outro caminho.") pra prender a leitura.
 - Sem religião: não cite Deus, Bíblia, versículos nem igreja. A pegada é humana e universal.
+- GANCHO PRO BEEPDO no meio do texto (não só no fim): na parte do "como fazer", cite o BeepDo de forma natural uma ou duas vezes, como ferramenta que ajuda a pessoa a não depender da memória (ex.: "Anote isso como uma tarefa no BeepDo com alarme pro fim do turno, e a ideia não morre no meio da correria."). Tom de dica de amigo, nunca de propaganda.
+- O item "Pra fazer hoje" deve, sempre que fizer sentido, terminar com uma ação no BeepDo (ex.: "...e crie essa tarefa no BeepDo agora.").
 
 - Texto original, escrito do zero com as suas palavras. NUNCA copie nem cite trechos do livro, nem frases entre aspas atribuídas ao autor. Use só a ideia, explicada do seu jeito.
 - Não invente dados, números, pesquisas ou citações. Se não tiver certeza de um número, não use.
@@ -194,6 +196,8 @@ async function tentar(aviso) {
   const corpo = limparHtml(m.corpo || '');
   const palavras = corpo.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
   if (palavras < 450) return `A matéria ficou curta (${palavras} palavras). Escreva entre 600 e 900 palavras.`;
+  const antesDoFim = corpo.split(/<h2>\s*Pra levar pro seu dia/i)[0] || '';
+  if (!/BeepDo/.test(antesDoFim)) return 'Faltou o gancho pro BeepDo no meio do texto: cite o app de forma natural na parte do "como fazer", antes de "Pra levar pro seu dia".';
   if (!/<h2>\s*Pra levar pro seu dia/i.test(corpo) || !corpo.includes('class="levar"')) return 'Faltou a seção <h2>Pra levar pro seu dia</h2> com a lista <ul class="levar"> (Pra lembrar, Pra pensar, Pra fazer hoje).';
   if (!/<h2>\s*No BeepDo/i.test(corpo)) return 'Faltou a seção <h2>No BeepDo</h2> com a lista de dicas no app.';
   if (!corpo.includes('class="ref"')) return 'Faltou o parágrafo de referência <p class="ref"> com o livro e o autor.';
