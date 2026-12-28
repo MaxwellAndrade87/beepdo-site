@@ -82,14 +82,23 @@ PAUTA DESTA MATÉRIA
 A matéria NÃO pode repetir o assunto nem o ângulo destes títulos já publicados:
 ${publicados.slice(0, 150).map(p => '- ' + p.titulo).join('\n')}
 
-REGRAS DE CONTEÚDO
+ESTILO (a pegada de um bom livro de reflexão e propósito, sem religião)
+- Abra com uma cena ou uma pergunta em que o leitor se reconheça na hora (ex.: "Você chega em casa cansado e sente que correu o dia todo sem sair do lugar?"). Nada de introdução genérica.
+- Fale direto com o leitor, usando "você", como uma conversa sincera e acolhedora. Frases curtas, ritmo de leitura fácil.
+- Uma ideia só, bem desenvolvida: o leitor tem que terminar sabendo exatamente qual é a mensagem.
+- Diga verdades com carinho: mostre o piloto automático, o que está por trás do problema e por que vale mudar, sem culpa e sem sermão.
+- Ligue a ideia a sentido e propósito: por que aquilo importa na vida da pessoa, não só como fazer.
+- Use pequenas frases de virada entre as partes (ex.: "E aqui está o ponto." / "Mas existe outro caminho.") pra prender a leitura.
+- Sem religião: não cite Deus, Bíblia, versículos nem igreja. A pegada é humana e universal.
+
 - Texto original, escrito do zero com as suas palavras. NUNCA copie nem cite trechos do livro, nem frases entre aspas atribuídas ao autor. Use só a ideia, explicada do seu jeito.
 - Não invente dados, números, pesquisas ou citações. Se não tiver certeza de um número, não use.
 - Traga a ideia para o dia a dia do leitor principal, com situações concretas da vida no Brasil (trabalho, casa, ônibus, fábrica, loja, plantão, escala...).
 - Explique a ideia, por que ela funciona e como aplicar em passos simples.
 - Sem conselho médico, psicológico ou financeiro específico. Em temas de saúde ou emoção, fale de rotina e organização e, se fizer sentido, sugira procurar um profissional.
 - Linguagem simples, direta, calorosa, sem jargão. Entre 600 e 900 palavras.
-- OBRIGATÓRIO: uma seção final com <h2>No BeepDo</h2> e uma lista com 2 ou 3 jeitos práticos de aplicar a ideia no app, usando só os recursos abaixo.
+- OBRIGATÓRIO: antes do BeepDo, uma seção <h2>Pra levar pro seu dia</h2> seguida de <ul class="levar"> com exatamente 3 itens: <li><strong>Pra lembrar:</strong> uma frase curta que resume a ideia.</li> <li><strong>Pra pensar:</strong> uma pergunta pessoal pro leitor responder pra si mesmo.</li> <li><strong>Pra fazer hoje:</strong> um passo pequeno e concreto, que caiba em 5 minutos.</li>
+- OBRIGATÓRIO: depois, uma seção final com <h2>No BeepDo</h2> e uma lista com 2 ou 3 jeitos práticos de aplicar a ideia no app, usando só os recursos abaixo.
 - OBRIGATÓRIO: logo depois da lista do BeepDo, um parágrafo curto de referência no formato: <p class="ref">Ideia inspirada no livro <em>${pauta.livro}</em>, de ${pauta.autor}.</p>
 - Feche com uma frase de impacto em <blockquote>, escrita por você (não é citação do livro).
 - Nunca use travessão (— ou –). Use hífen, vírgula ou ponto.
@@ -130,7 +139,7 @@ const limparHtml = h => semTravessao(h)
   .replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '$1')
   .replace(/<\s*(script|style|iframe|object|embed|form)[\s\S]*?<\s*\/\s*\1\s*>/gi, '')
   .replace(/<(?!\/?(p|h2|h3|ul|ol|li|strong|em|b|i|blockquote|br)\b)[^>]*>/gi, '')
-  .replace(/<(?!p class="ref")(\w+)\s[^>]*>/g, '<$1>')
+  .replace(/<(?!p class="ref"|ul class="levar")(\w+)\s[^>]*>/g, '<$1>')
   .replace(/^\s*<h1>[\s\S]*?<\/h1>/i, '')
   .trim();
 
@@ -185,6 +194,7 @@ async function tentar(aviso) {
   const corpo = limparHtml(m.corpo || '');
   const palavras = corpo.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
   if (palavras < 450) return `A matéria ficou curta (${palavras} palavras). Escreva entre 600 e 900 palavras.`;
+  if (!/<h2>\s*Pra levar pro seu dia/i.test(corpo) || !corpo.includes('class="levar"')) return 'Faltou a seção <h2>Pra levar pro seu dia</h2> com a lista <ul class="levar"> (Pra lembrar, Pra pensar, Pra fazer hoje).';
   if (!/<h2>\s*No BeepDo/i.test(corpo)) return 'Faltou a seção <h2>No BeepDo</h2> com a lista de dicas no app.';
   if (!corpo.includes('class="ref"')) return 'Faltou o parágrafo de referência <p class="ref"> com o livro e o autor.';
   if (/[“"][^”"]{60,}[”"]/.test(corpo.replace(/<[^>]+>/g, ''))) return 'Tem citação longa entre aspas. Não cite trechos; explique com suas palavras.';
