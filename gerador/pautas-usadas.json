@@ -340,5 +340,14 @@
   "categoria": "Trabalho",
   "slug": "tarefa-mais-dificil-primeiro",
   "data": "2026-12-29"
+ },
+ {
+  "chave": "Ikigai|Comunidade e amizades como parte da rotina|operadores e técnicos de fábrica e indústria",
+  "livro": "Ikigai",
+  "ideia": "Comunidade e amizades como parte da rotina",
+  "contexto": "operadores e técnicos de fábrica e indústria",
+  "categoria": "Rotina",
+  "slug": "como-manter-amizades-rotina",
+  "data": "2026-12-29"
  }
 ]
