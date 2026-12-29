@@ -5,6 +5,210 @@
 // e corpo (HTML simples: <p>, <h2>, <ul>, <ol>, <blockquote>, <a>).
 module.exports = [
   {
+    slug: 'escala-6x2-como-funciona-como-montar',
+    titulo: 'Escala 6x2: como funciona e como montar sem se perder nas folgas',
+    resumo: 'Entenda como funciona a escala 6x2, por que a folga muda de dia toda semana e como montar a sua, ou a da equipe, em poucos minutos.',
+    data: '2026-12-29', hora: '08:10', categoria: 'Dicas do app', leitura: 4,
+    capa: { emoji: '📅', de: '#6D4AE0', para: '#3B6FE0' },
+    palavrasChave: ['escala 6x2', 'como montar escala 6x2', 'folga escala 6x2', 'escala de trabalho'],
+    imagemPrompt: 'Uma supervisora de produção brasileira de uns 40 anos, de uniforme azul simples sem marca, em pé ao lado de um quadro branco com quadradinhos coloridos sem nenhum texto, conversando com dois colegas numa sala de fábrica, expressão tranquila. Luz natural, ambiente real.',
+    corpo: `
+<p>Alguém te chama pra um churrasco daqui a três sábados. Quem trabalha de segunda a sexta responde na hora. Você, que está na <strong>escala 6x2</strong>, precisa abrir o calendário, contar nos dedos e torcer pra não errar a conta.</p>
+<p>A boa notícia é que a 6x2 segue um padrão simples. Quando você entende o ciclo, a dúvida acaba.</p>
+
+<h2>Como funciona a escala 6x2</h2>
+<p>São seis dias seguidos de trabalho e dois de folga. O ciclo completo tem <strong>8 dias</strong>, e é aí que mora a confusão: a semana tem 7. Como sobra um dia, a folga anda um dia pra frente a cada ciclo.</p>
+<p>Se neste ciclo você folga na segunda e na terça, no próximo folga na terça e na quarta. Depois, na quarta e na quinta. Depois de 7 ciclos, ou 56 dias, tudo volta ao começo.</p>
+
+<h2>Como saber sua folga em qualquer data</h2>
+<ol>
+  <li>Anote o primeiro dia de uma folga sua que você já conhece.</li>
+  <li>Conte quantos dias faltam até a data que você quer.</li>
+  <li>Divida por 8 e olhe o resto. Se sobrar 0 ou 1, você está de folga. De 2 a 7, trabalha.</li>
+</ol>
+<p>Exemplo: sua folga começou no dia 1 e o churrasco é no dia 18. São 17 dias de distância. 17 dividido por 8 dá 2, com resto 1. Você está no segundo dia de folga. Pode confirmar presença.</p>
+
+<h2>Como montar a escala 6x2 de uma equipe</h2>
+<p>O segredo é não deixar todo mundo começar o ciclo no mesmo dia. Com quatro pessoas, comece cada uma com 2 dias de diferença. Assim, todo dia três trabalham e uma folga, sem buraco.</p>
+<ul>
+  <li><strong>Defina o mínimo por turno</strong> antes de distribuir as folgas.</li>
+  <li><strong>Confira o descanso</strong> entre o fim de um turno e o começo do outro quando alguém troca de horário.</li>
+  <li><strong>Registre as trocas.</strong> Troca combinada só de boca é a que dá problema.</li>
+</ul>
+<p>As regras de descanso, feriado e domingo dependem da lei e do acordo da sua categoria. Na dúvida, confirme com o RH ou com o sindicato.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li><strong>Pra você:</strong> abra <strong>Minha escala</strong>, escolha o modelo 6x2 e diga em que dia do ciclo está hoje. O app mostra a próxima folga e o mês inteiro, e você registra trocas e férias em cima. Se ela não aparecer no menu, ligue em Configurações, Aparência e uso.</li>
+  <li><strong>Pra quem lidera:</strong> a <strong>Área do Gestor</strong> (Premium) monta a escala da equipe, avisa quando um posto fica descoberto ou o descanso fica curto e exporta em planilha.</li>
+</ul>
+<p>Trabalha dia sim, dia não? Veja também <a href="/blog/escala-12x36-como-saber-folgas">como saber suas folgas na 12x36</a>.</p>
+<blockquote>Quem sabe a folga com antecedência para de pedir licença pra ter vida.</blockquote>
+`,
+  },
+  {
+    slug: 'escala-12x36-como-saber-folgas',
+    titulo: 'Escala 12x36: como saber seus dias de folga no mês inteiro',
+    resumo: 'Na escala 12x36 as folgas trocam de dia toda semana. Veja um jeito fácil de saber quando você trabalha e de planejar o mês sem errar.',
+    data: '2026-12-29', hora: '08:20', categoria: 'Dicas do app', leitura: 3,
+    capa: { emoji: '🏥', de: '#2E9E8F', para: '#3B6FE0' },
+    palavrasChave: ['escala 12x36', 'folga 12x36', 'calendário 12x36', 'plantão 12x36'],
+    imagemPrompt: 'Um técnico de enfermagem brasileiro de uns 30 anos, de uniforme verde claro liso, saindo de um hospital ao amanhecer com mochila nas costas e olhando para o celular com um leve sorriso. Luz suave da manhã, rua comum de cidade brasileira.',
+    corpo: `
+<p>"Você trabalha no dia 23?" Se você faz <strong>escala 12x36</strong>, já conhece essa pergunta e já conhece a pausa antes de responder. Um dia sim, um dia não parece fácil, até alguém pedir uma data três semanas à frente.</p>
+
+<h2>Como funciona a 12x36</h2>
+<p>São 12 horas de trabalho seguidas de 36 horas de descanso. Na prática, você trabalha um dia e folga no outro, num ciclo de 2 dias. Dá uns 15 plantões por mês.</p>
+<p>Como a semana tem 7 dias, um número ímpar, os dias se invertem toda semana. Se nesta você trabalha segunda, quarta, sexta e domingo, na próxima trabalha terça, quinta e sábado.</p>
+
+<h2>O truque do par e ímpar</h2>
+<p>Dentro do mesmo mês, seus plantões caem sempre em dias pares ou sempre em dias ímpares. Trabalhou no dia 3? Então trabalha no 5, no 7, no 23. Pronto, é só isso.</p>
+<p>O cuidado é na virada do mês:</p>
+<ul>
+  <li><strong>Mês com 31 dias:</strong> inverte. Quem trabalhava nos ímpares passa pros pares.</li>
+  <li><strong>Mês com 30 dias:</strong> continua igual.</li>
+  <li><strong>Fevereiro:</strong> com 28 dias continua igual, com 29 inverte.</li>
+</ul>
+
+<h2>Como planejar a vida em cima disso</h2>
+<ol>
+  <li><strong>Marque o mês todo de uma vez.</strong> Conferir dia por dia cansa e dá erro.</li>
+  <li><strong>Separe a folga de descanso da folga de resolver.</strong> Depois de um plantão pesado, deixe o banco e o mercado pra próxima.</li>
+  <li><strong>Mande suas folgas pra família.</strong> Evita convite no dia errado e cobrança injusta.</li>
+</ol>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Em <strong>Minha escala</strong>, escolha 12x36 e diga se hoje é plantão ou folga. O mês inteiro aparece pronto, sem conta.</li>
+  <li>Trocou plantão com um colega? Mude só aquele dia e anote com quem foi. O resto da escala não mexe.</li>
+  <li>Use <strong>Mandar minhas folgas</strong> pra copiar a lista e colar no WhatsApp da família.</li>
+  <li>Tem dois empregos? Dá pra cadastrar outra escala e olhar as duas.</li>
+</ul>
+<p>Faz plantão noturno? Leia <a href="/blog/trabalhar-a-noite-organizar-rotina">como organizar a rotina de quem trabalha à noite</a>.</p>
+<blockquote>Folga que você descobre na véspera vira descanso pela metade.</blockquote>
+`,
+  },
+  {
+    slug: 'alarme-que-toca-no-silencioso',
+    titulo: 'Alarme que toca no silencioso: como não perder um lembrete importante',
+    resumo: 'O lembrete chegou, mas o celular estava no silencioso. Entenda por que a notificação não toca e como ter um alarme que toca mesmo assim.',
+    data: '2026-12-29', hora: '08:30', categoria: 'Dicas do app', leitura: 3,
+    capa: { emoji: '⏰', de: '#5E3FF2', para: '#8E5CF7' },
+    palavrasChave: ['alarme que toca no silencioso', 'lembrete com alarme', 'celular no silencioso', 'alarme de tarefas'],
+    imagemPrompt: 'Uma mulher brasileira de uns 30 anos numa mesa de escritório simples, olhando surpresa e aliviada para o celular que está sobre a mesa com a tela virada para ela, sem conteúdo visível na tela. Colegas desfocados ao fundo, luz natural.',
+    corpo: `
+<p>Você fez tudo certo. Anotou, colocou o horário, confiou no celular. Horas depois, encontra a notificação ali, quietinha, avisando de algo que já passou. O aparelho estava no silencioso.</p>
+<p>Não foi falta de atenção. Você só usou o tipo de aviso errado pra algo que não podia passar. O que resolve é um <strong>alarme que toca no silencioso</strong>.</p>
+
+<h2>Por que a notificação não toca</h2>
+<p>No Android, cada tipo de som tem o próprio volume. A notificação obedece ao modo do celular: com som ela toca, no vibrar ela vibra, no silencioso ela só aparece. Já o alarme usa um volume separado, o mesmo do despertador. Por isso o despertador te acorda mesmo com o celular mudo.</p>
+
+<h2>Notificação ou alarme: qual usar?</h2>
+<ul>
+  <li><strong>Notificação</strong> serve pro que pode esperar: comprar pão, responder um e-mail, separar um documento.</li>
+  <li><strong>Alarme</strong> serve pro que tem hora: consulta, remédio, buscar o filho, entrar numa reunião, tirar a panela do fogo.</li>
+</ul>
+<p>Se tudo tocar como alarme, em uma semana você desliga sem ler. Guarde o barulho pro que importa.</p>
+
+<h2>Três coisas pra conferir no celular</h2>
+<ol>
+  <li><strong>Volume do alarme.</strong> Ele é separado do volume de toque. Se estiver no zero, nenhum alarme faz som.</li>
+  <li><strong>Não perturbe.</strong> O padrão é deixar alarmes passarem. Se você mudou isso, libere "Alarmes".</li>
+  <li><strong>Economia de bateria.</strong> Ela pode atrasar avisos. Deixe o app de tarefas sem restrição.</li>
+</ol>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>O <strong>modo alarme</strong> (Premium) toca como despertador e abre em tela cheia, mesmo no silencioso, com botões de Adiar e Concluir.</li>
+  <li>No plano grátis, o lembrete chega como notificação e segue o som ou a vibração do celular.</li>
+  <li>Em Configurações, Alarmes e notificações, ligue <strong>Escolher ao criar a tarefa</strong> pra decidir caso a caso entre notificação e alarme.</li>
+  <li>Toque em <strong>Testar alarme</strong> antes de confiar nele pra algo importante.</li>
+</ul>
+<p>Se o problema é esquecer mesmo com aviso, veja <a href="/blog/nunca-mais-esquecer-tarefas">o método dos 3 avisos</a>.</p>
+<blockquote>Lembrete bom não é o que aparece. É o que chega até você.</blockquote>
+`,
+  },
+  {
+    slug: 'trabalhar-a-noite-organizar-rotina',
+    titulo: 'Trabalhar à noite: como organizar a rotina, o sono e os compromissos',
+    resumo: 'Quem trabalha à noite vive na contramão do relógio. Veja como proteger o sono, encaixar compromissos e manter a rotina de pé.',
+    data: '2026-12-29', hora: '08:40', categoria: 'Dicas do app', leitura: 4,
+    capa: { emoji: '🌙', de: '#2B2F77', para: '#6D4AE0' },
+    palavrasChave: ['trabalhar à noite', 'rotina de quem trabalha à noite', 'turno da noite', 'trabalho noturno'],
+    imagemPrompt: 'Um homem brasileiro de uns 35 anos chegando em casa de manhã cedo depois do turno da noite, de roupa de trabalho simples sem marca, fechando a cortina do quarto para dormir, expressão cansada mas serena. Luz da manhã entrando pela fresta, quarto simples.',
+    corpo: `
+<p>São sete da manhã. A rua está acordando, o vizinho liga o carro, e você só quer fechar a cortina. Aí o celular toca: é a entrega, é o banco, é alguém que "achou que você já estava de pé".</p>
+<p><strong>Trabalhar à noite</strong> não é só trocar o horário. É viver num mundo que marca tudo pro seu horário de dormir. E é por isso que improvisar custa tão caro.</p>
+
+<h2>Trate o sono como compromisso</h2>
+<p>Quem dorme à noite não precisa defender o sono, porque ninguém liga às três da manhã. Você precisa. Dê ao seu descanso uma hora de começar e uma de terminar, e conte isso pra quem mora com você.</p>
+<p>Deixe o quarto escuro, avise a família e silencie as notificações. Se mesmo assim o sono ruim virar regra, converse com um médico. Não é frescura.</p>
+
+<h2>Monte o dia a partir da saída do turno</h2>
+<p>"Vou resolver de manhã" não funciona quando a manhã é o seu fim de noite. Pense em blocos:</p>
+<ol>
+  <li><strong>Ao sair:</strong> só o que é rápido e fica no caminho, como padaria ou farmácia.</li>
+  <li><strong>Ao acordar:</strong> uma coisa importante, antes de o resto do mundo te puxar.</li>
+  <li><strong>Antes do turno:</strong> refeição, bolsa, uniforme. Sem decidir nada na pressa.</li>
+</ol>
+
+<h2>Cuidado com a data que muda no meio do turno</h2>
+<p>Uma tarefa pra "terça à 1h da manhã" acontece no turno que começou na segunda. Muita gente perde compromisso por causa disso. Ao anotar, pense no dia do calendário, não no dia do plantão.</p>
+
+<h2>Guarde uma folga pra você</h2>
+<p>É tentador usar toda folga pra compensar o que ficou pra trás. Mas quem só trabalha, dorme e resolve pendência perde o motivo de estar fazendo tudo isso. Escolha um horário da semana que seja seu e não negocie.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Cadastre o seu turno em <strong>Minha escala</strong> e veja as próximas folgas antes de marcar qualquer compromisso.</li>
+  <li>Crie uma tarefa que se repete pra preparar a bolsa e a comida, com aviso uma hora antes de sair.</li>
+  <li>Use o <strong>Meu dia</strong> pra ver num só lugar o que cabe entre acordar e o próximo turno.</li>
+</ul>
+<p>Seu horário muda toda semana? Leia também <a href="/blog/rotina-de-quem-trabalha-por-turno">a rotina de quem trabalha por turno</a>.</p>
+<blockquote>Seu dia começa em outra hora. Isso não faz dele um dia menor.</blockquote>
+`,
+  },
+  {
+    slug: 'lembrete-para-tomar-remedio-na-hora',
+    titulo: 'Lembrete para tomar remédio: como não esquecer nem tomar duas vezes',
+    resumo: 'Tomei ou não tomei? Veja como criar um lembrete para tomar remédio na hora certa, marcar cada dose e perceber antes de a caixa acabar.',
+    data: '2026-12-29', hora: '08:50', categoria: 'Dicas do app', leitura: 3,
+    capa: { emoji: '💊', de: '#2E9E8F', para: '#5BBF8A' },
+    palavrasChave: ['lembrete para tomar remédio', 'horário de remédio', 'app para lembrar remédio', 'esquecer remédio'],
+    imagemPrompt: 'Uma senhora brasileira de uns 65 anos na cozinha de casa pela manhã, segurando um copo de água ao lado de um porta-comprimidos simples sem texto, com a filha adulta sorrindo ao lado. Luz natural, cozinha aconchegante e comum.',
+    corpo: `
+<p>Você para em frente à caixa e trava: "eu já tomei hoje?". Você lembra do copo de água, mas não sabe se foi agora há pouco ou ontem. Essa dúvida é mais comum do que parece, principalmente quando o remédio já virou hábito.</p>
+<p>Um bom <strong>lembrete para tomar remédio</strong> resolve duas coisas: avisar na hora e registrar que você tomou.</p>
+
+<h2>Por que a memória falha justo aqui</h2>
+<p>Quando um gesto se repete todo dia, o cérebro para de guardar cada vez. Os dias se misturam. Por isso confiar na lembrança funciona mal até pra quem é organizado. O que funciona é marcar na hora.</p>
+
+<h2>Como montar um lembrete que dá certo</h2>
+<ol>
+  <li><strong>Copie os horários da receita.</strong> Não tente ajustar de cabeça.</li>
+  <li><strong>Cole a dose em algo que você já faz,</strong> como o café ou escovar os dentes, se a receita permitir.</li>
+  <li><strong>Marque logo depois de tomar.</strong> Nunca antes, nem "daqui a pouco".</li>
+  <li><strong>Olhe quantos comprimidos restam</strong> e compre antes do último dia.</li>
+</ol>
+
+<h2>E se eu esquecer uma dose?</h2>
+<p>Não tome em dobro pra compensar por conta própria. A orientação muda de um remédio pra outro. Veja a bula e fale com o médico ou o farmacêutico.</p>
+
+<h2>Cuidando do remédio de outra pessoa</h2>
+<p>Se você cuida de pai, mãe ou filho, crie um lembrete pra cada remédio, com o nome da pessoa no título. Parece detalhe, mas evita confusão num dia corrido.</p>
+
+<h2>No BeepDo</h2>
+<ul>
+  <li>Em <strong>Rotinas</strong>, crie um remédio com a dose, de quanto em quanto tempo e por quantos dias. O app calcula os horários e avisa. O plano grátis inclui até 3 rotinas.</li>
+  <li>Marque a dose pelo próprio lembrete. Depois, é só abrir pra saber se já tomou.</li>
+  <li>Informe quantos comprimidos tem. Cada dose marcada desconta do estoque, e o app avisa quando estiver acabando.</li>
+</ul>
+<p>O BeepDo ajuda a lembrar, mas não substitui a orientação do seu médico.</p>
+<p>Seu celular vive no mudo? Veja <a href="/blog/alarme-que-toca-no-silencioso">como ter um alarme que toca no silencioso</a>.</p>
+<blockquote>Cuidar de si também é parar de depender da memória.</blockquote>
+`,
+  },
+  {
     slug: 'quando-o-dia-desanda-como-recomecar',
     titulo: 'Quando o dia desanda: como recomeçar às 3 da tarde sem jogar a semana fora',
     resumo: 'Imprevisto de manhã, plano todo atrasado e a vontade de desistir do dia. Veja como recomeçar no meio da tarde e salvar o que ainda dá.',
