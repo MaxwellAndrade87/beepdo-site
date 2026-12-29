@@ -322,5 +322,14 @@
   "categoria": "Rotina",
   "slug": "tempo-livre-sem-cobranca",
   "data": "2026-12-29"
+ },
+ {
+  "chave": "Descanse|Caminhadas e pausas que destravam ideias|estudantes que trabalham e estudam ao mesmo tempo",
+  "livro": "Descanse",
+  "ideia": "Caminhadas e pausas que destravam ideias",
+  "contexto": "estudantes que trabalham e estudam ao mesmo tempo",
+  "categoria": "Rotina",
+  "slug": "caminhada-criativa-estudos-trabalho",
+  "data": "2026-12-29"
  }
 ]
