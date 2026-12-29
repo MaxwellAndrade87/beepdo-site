@@ -331,5 +331,14 @@
   "categoria": "Rotina",
   "slug": "caminhada-criativa-estudos-trabalho",
   "data": "2026-12-29"
+ },
+ {
+  "chave": "Engula Esse Sapo|Fazer primeiro a tarefa mais difícil do dia|quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "livro": "Engula Esse Sapo",
+  "ideia": "Fazer primeiro a tarefa mais difícil do dia",
+  "contexto": "quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "categoria": "Trabalho",
+  "slug": "tarefa-mais-dificil-primeiro",
+  "data": "2026-12-29"
  }
 ]
