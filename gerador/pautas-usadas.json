@@ -358,5 +358,14 @@
   "categoria": "Trabalho",
   "slug": "bloqueio-tempo-horario-protegido",
   "data": "2026-12-29"
+ },
+ {
+  "chave": "Essencialismo|Cortar compromissos que não fazem mais sentido|donos de pequenos comércios e autônomos",
+  "livro": "Essencialismo",
+  "ideia": "Cortar compromissos que não fazem mais sentido",
+  "contexto": "donos de pequenos comércios e autônomos",
+  "categoria": "Trabalho",
+  "slug": "cortar-compromissos-sem-sentido",
+  "data": "2026-12-30"
  }
 ]
