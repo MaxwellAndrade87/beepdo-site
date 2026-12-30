@@ -367,5 +367,14 @@
   "categoria": "Trabalho",
   "slug": "cortar-compromissos-sem-sentido",
   "data": "2026-12-30"
+ },
+ {
+  "chave": "Hábitos Atômicos|Melhorar 1% por dia: pequenas melhoras que somam muito com o tempo|profissionais de saúde e plantonistas",
+  "livro": "Hábitos Atômicos",
+  "ideia": "Melhorar 1% por dia: pequenas melhoras que somam muito com o tempo",
+  "contexto": "profissionais de saúde e plantonistas",
+  "categoria": "Rotina",
+  "slug": "melhoria-continua-rotina-plantao",
+  "data": "2026-12-30"
  }
 ]
