@@ -376,5 +376,14 @@
   "categoria": "Rotina",
   "slug": "melhoria-continua-rotina-plantao",
   "data": "2026-12-30"
+ },
+ {
+  "chave": "O Modelo Toyota|Parar e resolver o problema na hora, sem esconder|quem cuida da casa e da família",
+  "livro": "O Modelo Toyota",
+  "ideia": "Parar e resolver o problema na hora, sem esconder",
+  "contexto": "quem cuida da casa e da família",
+  "categoria": "Trabalho",
+  "slug": "problemas-em-casa-sem-esconder",
+  "data": "2026-12-30"
  }
 ]
