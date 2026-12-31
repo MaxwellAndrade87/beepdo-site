@@ -403,5 +403,14 @@
   "categoria": "Rotina",
   "slug": "organizar-por-categoria-materiais-estudo",
   "data": "2026-12-31"
+ },
+ {
+  "chave": "Antifrágil|Sair mais forte do imprevisto, não só aguentar|profissionais de saúde e plantonistas",
+  "livro": "Antifrágil",
+  "ideia": "Sair mais forte do imprevisto, não só aguentar",
+  "contexto": "profissionais de saúde e plantonistas",
+  "categoria": "Resiliência",
+  "slug": "antifragilidade-trabalho-imprevistos-alternativas",
+  "data": "2026-12-31"
  }
 ]
