@@ -394,5 +394,14 @@
   "categoria": "Trabalho",
   "slug": "conversas-dificeis-tres-camadas",
   "data": "2026-12-31"
+ },
+ {
+  "chave": "A Mágica da Arrumação|Arrumar por categoria, não por cômodo|estudantes que trabalham e estudam ao mesmo tempo",
+  "livro": "A Mágica da Arrumação",
+  "ideia": "Arrumar por categoria, não por cômodo",
+  "contexto": "estudantes que trabalham e estudam ao mesmo tempo",
+  "categoria": "Rotina",
+  "slug": "organizar-por-categoria-materiais-estudo",
+  "data": "2026-12-31"
  }
 ]
