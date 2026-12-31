@@ -385,5 +385,14 @@
   "categoria": "Trabalho",
   "slug": "problemas-em-casa-sem-esconder",
   "data": "2026-12-30"
+ },
+ {
+  "chave": "Conversas Difíceis|As três conversas dentro de uma conversa difícil|estudantes que trabalham e estudam ao mesmo tempo",
+  "livro": "Conversas Difíceis",
+  "ideia": "As três conversas dentro de uma conversa difícil",
+  "contexto": "estudantes que trabalham e estudam ao mesmo tempo",
+  "categoria": "Trabalho",
+  "slug": "conversas-dificeis-tres-camadas",
+  "data": "2026-12-31"
  }
 ]
