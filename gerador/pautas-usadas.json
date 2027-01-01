@@ -421,5 +421,14 @@
   "categoria": "Trabalho",
   "slug": "pratica-deliberada-treinar-ponto-fraco",
   "data": "2026-12-31"
+ },
+ {
+  "chave": "Ikigai|Movimento leve todos os dias|quem trabalha de casa (home office)",
+  "livro": "Ikigai",
+  "ideia": "Movimento leve todos os dias",
+  "contexto": "quem trabalha de casa (home office)",
+  "categoria": "Rotina",
+  "slug": "movimento-leve-home-office",
+  "data": "2027-01-01"
  }
 ]
