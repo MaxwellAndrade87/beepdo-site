@@ -412,5 +412,14 @@
   "categoria": "Resiliência",
   "slug": "antifragilidade-trabalho-imprevistos-alternativas",
   "data": "2026-12-31"
+ },
+ {
+  "chave": "Garra|Prática deliberada: treinar o ponto fraco de propósito|estudantes que trabalham e estudam ao mesmo tempo",
+  "livro": "Garra",
+  "ideia": "Prática deliberada: treinar o ponto fraco de propósito",
+  "contexto": "estudantes que trabalham e estudam ao mesmo tempo",
+  "categoria": "Trabalho",
+  "slug": "pratica-deliberada-treinar-ponto-fraco",
+  "data": "2026-12-31"
  }
 ]
