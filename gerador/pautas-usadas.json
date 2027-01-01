@@ -439,5 +439,14 @@
   "categoria": "Resiliência",
   "slug": "nao-consigo-fazer-tudo",
   "data": "2027-01-01"
+ },
+ {
+  "chave": "Dar e Receber|Colaborar sem deixar de proteger o próprio tempo|quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "livro": "Dar e Receber",
+  "ideia": "Colaborar sem deixar de proteger o próprio tempo",
+  "contexto": "quem trabalha em turno ou escala (inclusive noite e fim de semana)",
+  "categoria": "Trabalho",
+  "slug": "colaboracao-trabalho-ajuda-sem-sobrecarga",
+  "data": "2027-01-01"
  }
 ]
