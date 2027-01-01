@@ -430,5 +430,14 @@
   "categoria": "Rotina",
   "slug": "movimento-leve-home-office",
   "data": "2027-01-01"
+ },
+ {
+  "chave": "Quatro Mil Semanas|Aceitar que nunca vai dar tempo de fazer tudo|operadores e técnicos de fábrica e indústria",
+  "livro": "Quatro Mil Semanas",
+  "ideia": "Aceitar que nunca vai dar tempo de fazer tudo",
+  "contexto": "operadores e técnicos de fábrica e indústria",
+  "categoria": "Resiliência",
+  "slug": "nao-consigo-fazer-tudo",
+  "data": "2027-01-01"
  }
 ]
