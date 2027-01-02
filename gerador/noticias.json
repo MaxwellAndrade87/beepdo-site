@@ -1,5 +1,34 @@
 [
  {
+  "slug": "proxima-acao-primeiro-emprego",
+  "data": "2027-01-01",
+  "hora": "23:39",
+  "categoria": "Trabalho",
+  "titulo": "Próxima ação: como saber o que fazer com cada pendência",
+  "resumo": "Descubra como definir a próxima ação de cada pendência e começar com mais clareza no primeiro emprego, sem precisar adivinhar o que fazer depois.",
+  "leitura": 4,
+  "capa": {
+   "emoji": "🎯",
+   "de": "#0E7490",
+   "para": "#14A3C2"
+  },
+  "imagemPrompt": "Fotografia realista de uma brasileira de aproximadamente 20 anos, auxiliar administrativa em seu primeiro emprego, sentada à mesa de um escritório simples nos fundos de uma pequena loja brasileira. Ela organiza uma pendência, com uma mão próxima a uma pasta lisa e a outra segurando um celular com a tela virada para si, sem conteúdo visível. Expressão atenta e tranquila, como quem acabou de entender o que precisa fazer. Roupa casual de trabalho sem marcas, luz natural de uma janela, ambiente cotidiano e acolhedor, enquadramento horizontal. Sem texto, letras, números, logotipos, marcas ou conteúdo legível em qualquer objeto. Pessoa fictícia, sem semelhança intencional com pessoas reais ou famosas.",
+  "imagemAlt": "Imagem ilustrativa: Próxima ação: como saber o que fazer com cada pendência",
+  "palavrasChave": [
+   "próxima ação",
+   "primeiro emprego",
+   "pendências no trabalho",
+   "organização pessoal",
+   "próxima ação"
+  ],
+  "livro": {
+   "titulo": "A Arte de Fazer Acontecer",
+   "autor": "David Allen"
+  },
+  "automatico": true,
+  "corpo": "<p>Seu supervisor pede para você cuidar do cadastro de um cliente. Você anota, atende outra pessoa e, quando volta à lista, fica olhando para aquelas palavras sem saber por onde começar. Falta definir a <strong>próxima ação</strong>: o que, exatamente, você vai fazer para esse pedido andar?</p><p>No primeiro emprego, isso acontece bastante. Você ainda está aprendendo os caminhos, os sistemas e até quem pode responder a cada dúvida. Uma anotação que parece suficiente na hora pode virar uma pergunta quando chega o momento de agir.</p><h2>Uma pendência não é uma instrução</h2><p><strong>Cadastro do cliente</strong> dá nome ao assunto, mas não diz o que fazer. Você precisa conferir os dados, pedir um documento ou descobrir quem autoriza uma alteração? Cada possibilidade leva a uma ação diferente.</p><p>E aqui está o ponto: quando a anotação deixa essa decisão escondida, você precisa refazer o raciocínio toda vez que olha para ela. Na correria da loja ou do escritório, é fácil passar para outra coisa que pareça mais clara.</p><p>Isso não significa que você seja desinteressado ou incapaz. Às vezes, a tarefa está parada porque foi registrada como assunto, não como ação. Trocar essa forma de escrever ajuda você a começar sem ter que interpretar o próprio recado.</p><h2>Como escrever uma próxima ação concreta</h2><p>A pergunta é simples: <strong>qual é a primeira coisa que eu consigo fazer, na prática, para essa pendência avançar?</strong> A resposta precisa descrever um movimento que você reconheça quando chegar a hora.</p><ol><li><strong>Escolha uma pendência real.</strong> Pegue algo que já está esperando, como conferir uma entrega recebida na loja.</li><li><strong>Descubra o que falta agora.</strong> Você já tem a nota fiscal ou precisa pedir esse documento ao responsável pelo recebimento?</li><li><strong>Escreva com um verbo específico.</strong> Em vez de resolver entrega, registre pedir a nota fiscal ao responsável pelo recebimento.</li><li><strong>Confira se está claro.</strong> Ao ler depois, você saberá o que fazer sem reconstruir toda a conversa?</li></ol><p>Não é preciso escrever cada movimento da mão nem prever o trabalho inteiro. O objetivo é tirar a dúvida que impede o começo. Se você já tem tudo para conferir a entrega, essa pode ser a ação; se falta a nota, pedir o documento vem antes.</p><p>No BeepDo, você pode colocar essa ação no nome da tarefa e guardar o contexto nas notas. Se houver um horário adequado para executá-la, marque um lembrete por notificação. Assim, quando o aviso chegar, ele traz uma orientação, não apenas o nome de um problema.</p><p>Compare outros exemplos do primeiro emprego:</p><ul><li><strong>Uniforme:</strong> perguntar ao encarregado onde retirar a camiseta do tamanho correto.</li><li><strong>Planilha:</strong> conferir os códigos dos produtos com a lista recebida por e-mail.</li><li><strong>Pedido do cliente:</strong> consultar no sistema se o produto está disponível.</li></ul><h2>Quando você ainda não sabe como fazer</h2><p>Mas existe uma situação importante: às vezes, você não conhece o procedimento. Nesse caso, inventar uma ação só para preencher a lista não ajuda. A próxima ação pode ser esclarecer a dúvida com a pessoa responsável.</p><p>Em vez de anotar entender o sistema, escreva perguntar à supervisora qual tela usar para consultar o estoque. Você transforma uma insegurança ampla em uma pergunta que alguém consegue responder. Pedir orientação também é trabalho quando isso é necessário para executar corretamente.</p><p>Depois de cumprir a ação, veja o que passou a ser possível e atualize a tarefa. Você não precisa ter todas as respostas antes de começar. Precisa reconhecer o próximo movimento seguro, dentro das suas responsabilidades.</p><p>Essa clareza vale mais do que uma lista bonita. Ela ajuda você a aprender o trabalho com autonomia, sem confundir autonomia com ter que adivinhar tudo sozinho.</p><h2>Pra levar pro seu dia</h2><ul class=\"levar\"><li><strong>Pra lembrar:</strong> Uma pendência fica mais clara quando diz o que fazer, não só qual é o assunto.</li><li><strong>Pra pensar:</strong> Qual tarefa sua está parada porque você ainda precisa descobrir como começar?</li><li><strong>Pra fazer hoje:</strong> Em cinco minutos, escolha uma pendência, escreva sua próxima ação com um verbo específico e crie essa tarefa no BeepDo agora.</li></ul><h2>No BeepDo</h2><ul><li>Use o nome da tarefa para registrar a ação concreta e as notas para guardar o contexto necessário.</li><li>Quando a ação tiver um momento adequado, defina data e hora e use um lembrete comum por notificação.</li><li>Depois de agir, conclua a tarefa e, se a pendência continuar, registre a próxima ação que ficou clara.</li></ul><p class=\"ref\">Ideia inspirada no livro <em>A Arte de Fazer Acontecer</em>, de David Allen.</p><blockquote>Você não precisa resolver tudo ao olhar para a lista. Precisa encontrar nela um começo claro.</blockquote>"
+ },
+ {
   "slug": "colaboracao-trabalho-ajuda-sem-sobrecarga",
   "data": "2027-01-01",
   "hora": "20:27",

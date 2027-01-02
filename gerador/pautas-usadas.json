@@ -448,5 +448,14 @@
   "categoria": "Trabalho",
   "slug": "colaboracao-trabalho-ajuda-sem-sobrecarga",
   "data": "2027-01-01"
+ },
+ {
+  "chave": "A Arte de Fazer Acontecer|Definir a próxima ação concreta de cada pendência|quem está no primeiro emprego",
+  "livro": "A Arte de Fazer Acontecer",
+  "ideia": "Definir a próxima ação concreta de cada pendência",
+  "contexto": "quem está no primeiro emprego",
+  "categoria": "Trabalho",
+  "slug": "proxima-acao-primeiro-emprego",
+  "data": "2027-01-01"
  }
 ]
